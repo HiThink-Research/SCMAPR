@@ -1,0 +1,29 @@
+{"id": 0, "prompt": "In a still frame, a stop sign", "label": "non-difficult", "stats": {"reason": "Simple static object with no complex constraints."}, "include_non_difficult": true}
+{"id": 1, "prompt": "a toilet, frozen in time", "label": "Temporal Consistency", "stats": {"reason": "Implies a frozen, static state over time, requiring temporal consistency."}, "include_non_difficult": true}
+{"id": 2, "prompt": "a laptop, frozen in time", "label": "non-difficult", "stats": {"reason": "Simple static object with a metaphorical but common description."}, "include_non_difficult": true}
+{"id": 3, "prompt": "A tranquil tableau of alley", "label": "Abstract Descriptions", "stats": {"reason": "Metaphorical language 'tranquil tableau' requires semantic grounding beyond literal objects."}, "include_non_difficult": true}
+{"id": 4, "prompt": "A tranquil tableau of bar", "label": "non-difficult", "stats": {"reason": "Simple static scene without complex constraints."}, "include_non_difficult": true}
+{"id": 5, "prompt": "A tranquil tableau of barn", "label": "non-difficult", "stats": {"reason": "Simple static scene without complex constraints."}, "include_non_difficult": true}
+{"id": 6, "prompt": "A tranquil tableau of bathroom", "label": "non-difficult", "stats": {"reason": "Simple, static scene description without complex constraints."}, "include_non_difficult": true}
+{"id": 7, "prompt": "A tranquil tableau of bedroom", "label": "non-difficult", "stats": {"reason": "Simple, static scene description without complex constraints."}, "include_non_difficult": true}
+{"id": 8, "prompt": "A tranquil tableau of cliff", "label": "non-difficult", "stats": {"reason": "Simple, static scene description without complex constraints."}, "include_non_difficult": true}
+{"id": 9, "prompt": "In a still frame, courtyard", "label": "non-difficult", "stats": {"reason": "Simple, static scene description without complex constraints."}, "include_non_difficult": true}
+{"id": 10, "prompt": "In a still frame, gas station", "label": "non-difficult", "stats": {"reason": "Simple static scene without complex constraints."}, "include_non_difficult": true}
+{"id": 11, "prompt": "A tranquil tableau of house", "label": "non-difficult", "stats": {"reason": "Simple, static scene with no complex constraints."}, "include_non_difficult": true}
+{"id": 12, "prompt": "indoor gymnasium, frozen in time", "label": "Temporal Consistency", "stats": {"reason": "The prompt describes a state of being 'frozen in time,' which is a specific temporal condition requiring consistent depiction across the video."}, "include_non_difficult": true}
+{"id": 13, "prompt": "A tranquil tableau of indoor library", "label": "non-difficult", "stats": {"reason": "Simple static scene without complex constraints."}, "include_non_difficult": true}
+{"id": 14, "prompt": "A tranquil tableau of kitchen", "label": "non-difficult", "stats": {"reason": "Simple, static scene description without complex constraints."}, "include_non_difficult": true}
+{"id": 15, "prompt": "A tranquil tableau of palace", "label": "non-difficult", "stats": {"reason": "Simple static scene without complex constraints"}, "include_non_difficult": true}
+{"id": 16, "prompt": "In a still frame, parking lot", "label": "non-difficult", "stats": {"reason": "Simple static scene with no complex constraints."}, "include_non_difficult": true}
+{"id": 17, "prompt": "In a still frame, phone booth", "label": "non-difficult", "stats": {"reason": "Simple static scene with no complex elements."}, "include_non_difficult": true}
+{"id": 18, "prompt": "A tranquil tableau of restaurant", "label": "non-difficult", "stats": {"reason": "Simple, static scene description without complex constraints."}, "include_non_difficult": true}
+{"id": 19, "prompt": "A tranquil tableau of tower", "label": "Abstract Descriptions", "stats": {"reason": "Metaphorical and symbolic language requiring semantic grounding."}, "include_non_difficult": true}
+{"id": 20, "prompt": "A tranquil tableau of a bowl", "label": "non-difficult", "stats": {"reason": "Simple, static scene with no complex constraints."}, "include_non_difficult": true}
+{"id": 21, "prompt": "A tranquil tableau of an apple", "label": "non-difficult", "stats": {"reason": "Simple, static object description with no complex constraints."}, "include_non_difficult": true}
+{"id": 22, "prompt": "A tranquil tableau of a bench", "label": "non-difficult", "stats": {"reason": "Simple, static scene with no complex constraints."}, "include_non_difficult": true}
+{"id": 23, "prompt": "A tranquil tableau of a bed", "label": "non-difficult", "stats": {"reason": "Simple, static scene with no complex constraints."}, "include_non_difficult": true}
+{"id": 24, "prompt": "A tranquil tableau of a chair", "label": "non-difficult", "stats": {"reason": "Simple, static scene with no complex constraints."}, "include_non_difficult": true}
+{"id": 25, "prompt": "A tranquil tableau of a cup", "label": "non-difficult", "stats": {"reason": "Simple, static object description without complex constraints."}, "include_non_difficult": true}
+{"id": 26, "prompt": "A tranquil tableau of a dining table", "label": "non-difficult", "stats": {"reason": "Simple, static scene with no complex constraints."}, "include_non_difficult": true}
+{"id": 27, "prompt": "In a still frame, a pear", "label": "non-difficult", "stats": {"reason": "Simple static object with no complex constraints."}, "include_non_difficult": true}
+{"id": 28, "prompt": "A tranquil tableau of a bunch of grapes", "label": "non-difficult", "stats": {"reason": "Simple, static scene with no complex constraints."}, "include_non_difficult": true}

@@ -1,0 +1,4 @@
+{"id": 0, "prompt": "A cat sits on a bookshelf while a dog sleeps under the table beside a lamp.", "label": "Complex Spatial Relations", "stats": {"reason": "Explicit spatial positions (on, under, beside) must be satisfied."}, "include_non_difficult": false}
+{"id": 1, "prompt": "Hope dances in a field of forgotten dreams.", "label": "Abstract Descriptions", "stats": {"reason": "Metaphorical and symbolic intent requiring semantic grounding."}, "include_non_difficult": false}
+{"id": 2, "prompt": "A busy street shows people walking, cars passing, and signs glowing in the rain.", "label": "Multi-Element Scenes", "stats": {"reason": "High visual density with many salient entities and objects."}, "include_non_difficult": false}
+{"id": 3, "prompt": "A bud opens slowly into a blooming flower.", "label": "Temporal Consistency", "stats": {"reason": "Focus on slow, continuous state progression from bud to flower."}, "include_non_difficult": false}

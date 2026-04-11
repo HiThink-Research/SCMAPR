@@ -1,0 +1,1000 @@
+{"id": 1, "atoms": ["hope"], "complexity": 2, "expected_failures": ["no visual anchor"]}
+{"id": 2, "atoms": ["memory"], "complexity": 2, "expected_failures": ["ambiguous object"]}
+{"id": 3, "atoms": ["soft rising"], "complexity": 2, "expected_failures": ["unclear subject"]}
+{"id": 4, "atoms": ["light"], "complexity": 2, "expected_failures": ["light behavior undefined"]}
+{"id": 5, "atoms": ["feeling"], "complexity": 2, "expected_failures": ["no physical form"]}
+{"id": 6, "atoms": ["shadows"], "complexity": 3, "expected_failures": ["shadow origin unclear"]}
+{"id": 7, "atoms": ["warm fading"], "complexity": 2, "expected_failures": ["missing source object"]}
+{"id": 8, "atoms": ["dream"], "complexity": 2, "expected_failures": ["abstract target"]}
+{"id": 9, "atoms": ["echoes"], "complexity": 2, "expected_failures": ["sound-to-visual mapping unclear"]}
+{"id": 10, "atoms": ["hope"], "complexity": 2, "expected_failures": ["insufficient visual cues"]}
+{"id": 11, "atoms": ["glowing"], "complexity": 3, "expected_failures": ["glow object missing"]}
+{"id": 12, "atoms": ["emotion"], "complexity": 2, "expected_failures": ["no concrete form"]}
+{"id": 13, "atoms": ["time", "thought"], "complexity": 3, "expected_failures": ["non-visual concepts"]}
+{"id": 14, "atoms": ["light falling"], "complexity": 3, "expected_failures": ["ambiguous motion"]}
+{"id": 15, "atoms": ["presence"], "complexity": 2, "expected_failures": ["invisible subject"]}
+{"id": 16, "atoms": ["feeling"], "complexity": 2, "expected_failures": ["no visual elements"]}
+{"id": 17, "atoms": ["gentle movement"], "complexity": 2, "expected_failures": ["missing entities"]}
+{"id": 18, "atoms": ["spark"], "complexity": 2, "expected_failures": ["spark source undefined"]}
+{"id": 19, "atoms": ["thought"], "complexity": 2, "expected_failures": ["non-visual subject"]}
+{"id": 20, "atoms": ["hope blooming"], "complexity": 3, "expected_failures": ["metaphor requires grounding"]}
+{"id": 21, "atoms": ["rising"], "complexity": 2, "expected_failures": ["no subject"]}
+{"id": 22, "atoms": ["memory"], "complexity": 2, "expected_failures": ["no visual anchor"]}
+{"id": 23, "atoms": ["feeling", "light"], "complexity": 2, "expected_failures": ["undefined entities"]}
+{"id": 24, "atoms": ["time"], "complexity": 2, "expected_failures": ["non-visual concept"]}
+{"id": 25, "atoms": ["hope"], "complexity": 2, "expected_failures": ["floating without context"]}
+{"id": 26, "atoms": ["shadows"], "complexity": 3, "expected_failures": ["origin unclear"]}
+{"id": 27, "atoms": ["warm shape"], "complexity": 2, "expected_failures": ["missing subject"]}
+{"id": 28, "atoms": ["glow"], "complexity": 2, "expected_failures": ["glow source unknown"]}
+{"id": 29, "atoms": ["echo"], "complexity": 2, "expected_failures": ["sound converted to visuals"]}
+{"id": 30, "atoms": ["emotion"], "complexity": 2, "expected_failures": ["no concrete form"]}
+{"id": 31, "atoms": ["spark"], "complexity": 2, "expected_failures": ["spark origin ambiguous"]}
+{"id": 32, "atoms": ["delicate feeling"], "complexity": 2, "expected_failures": ["unvisualizable subject"]}
+{"id": 33, "atoms": ["presence"], "complexity": 2, "expected_failures": ["invisible subject"]}
+{"id": 34, "atoms": ["light"], "complexity": 2, "expected_failures": ["no direction hints"]}
+{"id": 35, "atoms": ["pale feeling"], "complexity": 2, "expected_failures": ["abstract-only concept"]}
+{"id": 36, "atoms": ["hope"], "complexity": 2, "expected_failures": ["brief flicker ambiguous"]}
+{"id": 37, "atoms": ["thought"], "complexity": 2, "expected_failures": ["non-material subject"]}
+{"id": 38, "atoms": ["forgotten thing"], "complexity": 2, "expected_failures": ["identity unclear"]}
+{"id": 39, "atoms": ["glow"], "complexity": 3, "expected_failures": ["directionless movement"]}
+{"id": 40, "atoms": ["emotion"], "complexity": 2, "expected_failures": ["no physical grounding"]}
+{"id": 41, "atoms": ["hope"], "complexity": 2, "expected_failures": ["no environment"]}
+{"id": 42, "atoms": ["soft unfolding"], "complexity": 2, "expected_failures": ["no subject"]}
+{"id": 43, "atoms": ["thought"], "complexity": 2, "expected_failures": ["undefined motion"]}
+{"id": 44, "atoms": ["glow"], "complexity": 2, "expected_failures": ["no anchor object"]}
+{"id": 45, "atoms": ["feeling"], "complexity": 2, "expected_failures": ["lack of physical form"]}
+{"id": 46, "atoms": ["shadows"], "complexity": 3, "expected_failures": ["missing light source"]}
+{"id": 47, "atoms": ["memory"], "complexity": 2, "expected_failures": ["abstract concept only"]}
+{"id": 48, "atoms": ["small flicker"], "complexity": 2, "expected_failures": ["no emitter"]}
+{"id": 49, "atoms": ["whisper"], "complexity": 2, "expected_failures": ["sound-visual mapping unclear"]}
+{"id": 50, "atoms": ["emotion"], "complexity": 2, "expected_failures": ["non-material subject"]}
+{"id": 51, "atoms": ["spark"], "complexity": 2, "expected_failures": ["spark placement ambiguous"]}
+{"id": 52, "atoms": ["fragile thing"], "complexity": 2, "expected_failures": ["no shape info"]}
+{"id": 53, "atoms": ["echo"], "complexity": 2, "expected_failures": ["no visual definition"]}
+{"id": 54, "atoms": ["brightness"], "complexity": 2, "expected_failures": ["metaphorical meaning only"]}
+{"id": 55, "atoms": ["feeling"], "complexity": 2, "expected_failures": ["circular motion unclear"]}
+{"id": 56, "atoms": ["warm thing"], "complexity": 2, "expected_failures": ["hidden subject undefined"]}
+{"id": 57, "atoms": ["thin glow"], "complexity": 2, "expected_failures": ["glow type unknown"]}
+{"id": 58, "atoms": ["thought"], "complexity": 2, "expected_failures": ["incomplete event"]}
+{"id": 59, "atoms": ["light"], "complexity": 2, "expected_failures": ["no object to illuminate"]}
+{"id": 60, "atoms": ["emotion"], "complexity": 2, "expected_failures": ["no physical grounding"]}
+{"id": 61, "atoms": ["thought"], "complexity": 2, "expected_failures": ["no physical referent"]}
+{"id": 62, "atoms": ["faint thing"], "complexity": 2, "expected_failures": ["undefined subject"]}
+{"id": 63, "atoms": ["glow"], "complexity": 2, "expected_failures": ["no emitter object"]}
+{"id": 64, "atoms": ["emotion"], "complexity": 2, "expected_failures": ["non-visual entity"]}
+{"id": 65, "atoms": ["spark"], "complexity": 2, "expected_failures": ["brief event ambiguous"]}
+{"id": 66, "atoms": ["feeling"], "complexity": 2, "expected_failures": ["no concrete form"]}
+{"id": 67, "atoms": ["gentle thing"], "complexity": 2, "expected_failures": ["no context"]}
+{"id": 68, "atoms": ["pale light"], "complexity": 2, "expected_failures": ["light behavior unclear"]}
+{"id": 69, "atoms": ["presence"], "complexity": 2, "expected_failures": ["invisible entity"]}
+{"id": 70, "atoms": ["emotion"], "complexity": 2, "expected_failures": ["missing subject"]}
+{"id": 71, "atoms": ["spark"], "complexity": 2, "expected_failures": ["no environment"]}
+{"id": 72, "atoms": ["uncertain form"], "complexity": 2, "expected_failures": ["ambiguous structure"]}
+{"id": 73, "atoms": ["light"], "complexity": 2, "expected_failures": ["bending direction unclear"]}
+{"id": 74, "atoms": ["thought"], "complexity": 2, "expected_failures": ["dissolution undefined"]}
+{"id": 75, "atoms": ["echo"], "complexity": 2, "expected_failures": ["no visual grounding"]}
+{"id": 76, "atoms": ["warm trace"], "complexity": 2, "expected_failures": ["no spatial anchor"]}
+{"id": 77, "atoms": ["fading thing"], "complexity": 2, "expected_failures": ["hidden subject unclear"]}
+{"id": 78, "atoms": ["feeling"], "complexity": 2, "expected_failures": ["hovering without context"]}
+{"id": 79, "atoms": ["glow"], "complexity": 2, "expected_failures": ["shift undefined"]}
+{"id": 80, "atoms": ["hope"], "complexity": 2, "expected_failures": ["abstract-only subject"]}
+{"id": 81, "atoms": ["dog", "bench", "bird"], "complexity": 3, "expected_failures": ["reference for 'above' unclear"]}
+{"id": 82, "atoms": ["man", "table", "lamp"], "complexity": 3, "expected_failures": ["lamp position ambiguous"]}
+{"id": 83, "atoms": ["cat", "chair", "unknown object"], "complexity": 3, "expected_failures": ["'above it' unclear: cat or chair?"]}
+{"id": 84, "atoms": ["kids", "fountain", "pigeon"], "complexity": 3, "expected_failures": ["bird reference ambiguous"]}
+{"id": 85, "atoms": ["woman", "bicycle", "cat"], "complexity": 2, "expected_failures": ["distance relations unclear"]}
+{"id": 86, "atoms": ["robot", "desk", "light"], "complexity": 3, "expected_failures": ["light anchor unclear"]}
+{"id": 87, "atoms": ["man", "tree", "kite"], "complexity": 3, "expected_failures": ["depth ordering unclear"]}
+{"id": 88, "atoms": ["girl", "box", "lamp"], "complexity": 3, "expected_failures": ["lamp relation ambiguous"]}
+{"id": 89, "atoms": ["dog", "stroller", "unknown object"], "complexity": 3, "expected_failures": ["'behind' object missing"]}
+{"id": 90, "atoms": ["person", "railing", "bird"], "complexity": 2, "expected_failures": ["bird proximity unclear"]}
+{"id": 91, "atoms": ["child", "table", "ball"], "complexity": 2, "expected_failures": ["ball position ambiguous"]}
+{"id": 92, "atoms": ["fox", "log", "unknown object"], "complexity": 3, "expected_failures": ["object above undefined"]}
+{"id": 93, "atoms": ["man", "couch", "lamp"], "complexity": 3, "expected_failures": ["spatial grouping vague"]}
+{"id": 94, "atoms": ["cyclist", "fence", "bag"], "complexity": 2, "expected_failures": ["side placement unclear"]}
+{"id": 95, "atoms": ["woman", "car", "sign"], "complexity": 3, "expected_failures": ["sign height unclear"]}
+{"id": 96, "atoms": ["bird", "person", "object"], "complexity": 3, "expected_failures": ["what is 'above'? ambiguous"]}
+{"id": 97, "atoms": ["pot", "window", "cup"], "complexity": 2, "expected_failures": ["cup orientation unclear"]}
+{"id": 98, "atoms": ["dog", "tree", "toy"], "complexity": 3, "expected_failures": ["toy location vague"]}
+{"id": 99, "atoms": ["person", "bench", "hat"], "complexity": 3, "expected_failures": ["hat floating above unclear"]}
+{"id": 100, "atoms": ["kid", "box", "lamp"], "complexity": 3, "expected_failures": ["lamp distance ambiguous"]}
+{"id": 101, "atoms": ["man", "wall", "bird"], "complexity": 3, "expected_failures": ["bird reference unclear"]}
+{"id": 102, "atoms": ["fox", "lantern", "unknown object"], "complexity": 3, "expected_failures": ["'behind' unspecified object"]}
+{"id": 103, "atoms": ["woman", "bridge", "crow"], "complexity": 2, "expected_failures": ["distance relations unclear"]}
+{"id": 104, "atoms": ["kid", "tree", "balloon"], "complexity": 2, "expected_failures": ["balloon height ambiguous"]}
+{"id": 105, "atoms": ["robot", "shelf", "box"], "complexity": 3, "expected_failures": ["'below' depth uncertain"]}
+{"id": 106, "atoms": ["dog", "bench", "bag"], "complexity": 2, "expected_failures": ["bench occlusion ambiguous"]}
+{"id": 107, "atoms": ["person", "cart", "lamp"], "complexity": 3, "expected_failures": ["lamp placement unclear"]}
+{"id": 108, "atoms": ["cat", "window", "unknown object"], "complexity": 3, "expected_failures": ["ambiguous 'above' anchor"]}
+{"id": 109, "atoms": ["man", "car", "poster"], "complexity": 3, "expected_failures": ["poster height undefined"]}
+{"id": 110, "atoms": ["cyclist", "railing", "bottle"], "complexity": 2, "expected_failures": ["relative distance vague"]}
+{"id": 111, "atoms": ["girl", "fountain", "pigeons"], "complexity": 3, "expected_failures": ["multi-object height ambiguous"]}
+{"id": 112, "atoms": ["turtle", "rock", "leaf"], "complexity": 2, "expected_failures": ["leaf position unclear"]}
+{"id": 113, "atoms": ["boy", "tree", "drone"], "complexity": 3, "expected_failures": ["drone orientation unclear"]}
+{"id": 114, "atoms": ["person", "stairs", "bike"], "complexity": 3, "expected_failures": ["bike position vague"]}
+{"id": 115, "atoms": ["dog", "fence", "toy"], "complexity": 3, "expected_failures": ["toy 'under' ambiguous"]}
+{"id": 116, "atoms": ["woman", "counter", "light"], "complexity": 2, "expected_failures": ["light anchor unclear"]}
+{"id": 117, "atoms": ["man", "door", "hat"], "complexity": 2, "expected_failures": ["hat location vague"]}
+{"id": 118, "atoms": ["rabbit", "chair", "unknown object"], "complexity": 3, "expected_failures": ["undefined 'beside' object"]}
+{"id": 119, "atoms": ["worker", "crates", "lamp"], "complexity": 3, "expected_failures": ["lamp reference unclear"]}
+{"id": 120, "atoms": ["child", "window", "bird"], "complexity": 2, "expected_failures": ["bird proximity ambiguous"]}
+{"id": 121, "atoms": ["man", "gate", "bag"], "complexity": 3, "expected_failures": ["bag anchor ambiguous"]}
+{"id": 122, "atoms": ["cat", "sofa", "toy"], "complexity": 2, "expected_failures": ["toy distance unclear"]}
+{"id": 123, "atoms": ["woman", "tree", "scarf"], "complexity": 3, "expected_failures": ["scarf placement vague"]}
+{"id": 124, "atoms": ["boy", "pond", "bird"], "complexity": 3, "expected_failures": ["bird height unclear"]}
+{"id": 125, "atoms": ["dog", "fence", "unknown object"], "complexity": 3, "expected_failures": ["reference for 'behind' missing"]}
+{"id": 126, "atoms": ["person", "sign", "lamp"], "complexity": 3, "expected_failures": ["lamp anchor unclear"]}
+{"id": 127, "atoms": ["fox", "stump", "leaf"], "complexity": 2, "expected_failures": ["leaf position ambiguous"]}
+{"id": 128, "atoms": ["robot", "crate", "light"], "complexity": 3, "expected_failures": ["vertical relation unclear"]}
+{"id": 129, "atoms": ["girl", "mailbox", "note"], "complexity": 3, "expected_failures": ["floating object unclear"]}
+{"id": 130, "atoms": ["man", "railing", "bird"], "complexity": 2, "expected_failures": ["bird proximity vague"]}
+{"id": 131, "atoms": ["deer", "rock", "mist"], "complexity": 3, "expected_failures": ["mist height unclear"]}
+{"id": 132, "atoms": ["person", "bench", "hat"], "complexity": 3, "expected_failures": ["hat anchor ambiguous"]}
+{"id": 133, "atoms": ["cat", "lamp", "plant"], "complexity": 2, "expected_failures": ["lamp-cat relation unclear"]}
+{"id": 134, "atoms": ["kid", "tree", "drone"], "complexity": 3, "expected_failures": ["drone depth unclear"]}
+{"id": 135, "atoms": ["woman", "bridge", "bag"], "complexity": 2, "expected_failures": ["bag location vague"]}
+{"id": 136, "atoms": ["man", "boxes", "light"], "complexity": 3, "expected_failures": ["light position unclear"]}
+{"id": 137, "atoms": ["rabbit", "pot", "unknown object"], "complexity": 3, "expected_failures": ["'above' object undefined"]}
+{"id": 138, "atoms": ["person", "stairs", "sign"], "complexity": 3, "expected_failures": ["sign depth unclear"]}
+{"id": 139, "atoms": ["dog", "log", "rope"], "complexity": 2, "expected_failures": ["rope placement vague"]}
+{"id": 140, "atoms": ["girl", "chair", "book"], "complexity": 3, "expected_failures": ["book-floating ambiguity"]}
+{"id": 141, "atoms": ["man", "pillar", "bag"], "complexity": 2, "expected_failures": ["bag distance unclear"]}
+{"id": 142, "atoms": ["dog", "tree", "toy"], "complexity": 3, "expected_failures": ["toy height ambiguous"]}
+{"id": 143, "atoms": ["girl", "fence", "cat"], "complexity": 2, "expected_failures": ["entity spacing vague"]}
+{"id": 144, "atoms": ["person", "counter", "fan"], "complexity": 3, "expected_failures": ["fan anchor unclear"]}
+{"id": 145, "atoms": ["bird", "bench", "person"], "complexity": 3, "expected_failures": ["bench-person relation vague"]}
+{"id": 146, "atoms": ["rabbit", "bucket", "unknown object"], "complexity": 3, "expected_failures": ["'above' reference undefined"]}
+{"id": 147, "atoms": ["boy", "swing", "kite"], "complexity": 3, "expected_failures": ["kite depth ambiguous"]}
+{"id": 148, "atoms": ["woman", "window", "cup"], "complexity": 3, "expected_failures": ["cup placement vague"]}
+{"id": 149, "atoms": ["man", "door", "hat"], "complexity": 2, "expected_failures": ["hat proximity unclear"]}
+{"id": 150, "atoms": ["fox", "rock", "leaf"], "complexity": 2, "expected_failures": ["leaf height unclear"]}
+{"id": 151, "atoms": ["kid", "box", "ball"], "complexity": 2, "expected_failures": ["ball depth uncertain"]}
+{"id": 152, "atoms": ["person", "cart", "lamp"], "complexity": 3, "expected_failures": ["lamp anchor ambiguous"]}
+{"id": 153, "atoms": ["cat", "sofa", "unknown object"], "complexity": 3, "expected_failures": ["'above' entity unspecified"]}
+{"id": 154, "atoms": ["dog", "bush", "collar"], "complexity": 2, "expected_failures": ["collar placement unclear"]}
+{"id": 155, "atoms": ["man", "bench", "bottle"], "complexity": 3, "expected_failures": ["bottle floating ambiguity"]}
+{"id": 156, "atoms": ["woman", "crates", "sign"], "complexity": 3, "expected_failures": ["sign height unclear"]}
+{"id": 157, "atoms": ["bird", "tree", "person"], "complexity": 3, "expected_failures": ["tree-person distance vague"]}
+{"id": 158, "atoms": ["turtle", "pot", "leaf"], "complexity": 2, "expected_failures": ["leaf anchor unclear"]}
+{"id": 159, "atoms": ["kid", "chair", "toy"], "complexity": 2, "expected_failures": ["toy location ambiguous"]}
+{"id": 160, "atoms": ["person", "railing", "bag"], "complexity": 2, "expected_failures": ["bag 'below' depth unclear"]}
+{"id": 161, "atoms": ["kids", "dog", "glowing bits"], "complexity": 3, "expected_failures": ["glow flicker", "dog deformation"]}
+{"id": 162, "atoms": ["people", "animals", "drifting lights"], "complexity": 3, "expected_failures": ["light instability", "animal identity shifts"]}
+{"id": 163, "atoms": ["man", "cat", "bright dust"], "complexity": 3, "expected_failures": ["dust flicker", "cat texture issues"]}
+{"id": 164, "atoms": ["children", "bird", "shimmering stuff"], "complexity": 3, "expected_failures": ["bird motion jitter", "shimmering inconsistency"]}
+{"id": 165, "atoms": ["woman", "dog", "bright fragments"], "complexity": 3, "expected_failures": ["fragment flicker", "dog appearance inconsistencies"]}
+{"id": 166, "atoms": ["kids", "toys", "glowing dots"], "complexity": 3, "expected_failures": ["dot instability", "toy disappearing"]}
+{"id": 167, "atoms": ["people", "robot pet", "sparkly bits"], "complexity": 3, "expected_failures": ["robot deformation", "spark jitter"]}
+{"id": 168, "atoms": ["group", "balloons", "creature", "glowing dust"], "complexity": 4, "expected_failures": ["balloon merge", "creature flicker", "dust instability"]}
+{"id": 169, "atoms": ["friends", "snacks", "lights"], "complexity": 3, "expected_failures": ["floating light flicker", "snack shape distortion"]}
+{"id": 170, "atoms": ["family", "pets", "shimmering shapes"], "complexity": 3, "expected_failures": ["shape instability", "pet identity switching"]}
+{"id": 171, "atoms": ["kids", "fox", "glowing particles"], "complexity": 3, "expected_failures": ["particle flicker", "fox morphing"]}
+{"id": 172, "atoms": ["people", "bags", "cat", "spark dust"], "complexity": 4, "expected_failures": ["bag deformation", "spark noise instability"]}
+{"id": 173, "atoms": ["traveler", "dog", "glowing shapes"], "complexity": 3, "expected_failures": ["shape motion drift", "dog structure collapse"]}
+{"id": 174, "atoms": ["students", "books", "bright motes"], "complexity": 3, "expected_failures": ["mote flicker", "book text flicker"]}
+{"id": 175, "atoms": ["vendor", "fruit", "chickens", "glowing bits"], "complexity": 4, "expected_failures": ["fruit deformation", "chicken animation artifacts"]}
+{"id": 176, "atoms": ["woman", "flowers", "bird", "floating points"], "complexity": 4, "expected_failures": ["floating point jitter", "bird wing distortion"]}
+{"id": 177, "atoms": ["kids", "puppy", "shimmering things"], "complexity": 3, "expected_failures": ["puppy deformation", "spark flicker"]}
+{"id": 178, "atoms": ["man", "tools", "goat", "fragments"], "complexity": 4, "expected_failures": ["fragment instability", "goat stretching"]}
+{"id": 179, "atoms": ["people", "robot", "glowing dust"], "complexity": 3, "expected_failures": ["robot rigid-motion failure", "dust flickering"]}
+{"id": 180, "atoms": ["kids", "markers", "cat", "bright flakes"], "complexity": 4, "expected_failures": ["flake instability", "cat detail loss"]}
+{"id": 181, "atoms": ["people", "animals", "shimmering dots"], "complexity": 3, "expected_failures": ["dot flicker", "animal merging"]}
+{"id": 182, "atoms": ["boy", "lizard", "glowing bits"], "complexity": 3, "expected_failures": ["lizard deformation", "bit instability"]}
+{"id": 183, "atoms": ["kids", "dog", "bright dust"], "complexity": 3, "expected_failures": ["dust scatter inconsistency", "dog identity switching"]}
+{"id": 184, "atoms": ["woman", "baskets", "goats", "glowing specks"], "complexity": 4, "expected_failures": ["basket collapsing", "goat shape drift"]}
+{"id": 185, "atoms": ["people", "drinks", "fox", "fragments"], "complexity": 4, "expected_failures": ["fragment flicker", "fox artifacting"]}
+{"id": 186, "atoms": ["group", "drums", "bird", "bright motes"], "complexity": 4, "expected_failures": ["mote vibration", "bird motion blur"]}
+{"id": 187, "atoms": ["kids", "performer", "dog", "glowing shapes"], "complexity": 4, "expected_failures": ["identity confusion", "shape instability"]}
+{"id": 188, "atoms": ["traveler", "gear", "creature", "particles"], "complexity": 4, "expected_failures": ["particle flicker", "creature deformation"]}
+{"id": 189, "atoms": ["people", "goods", "cat", "glowing streaks"], "complexity": 4, "expected_failures": ["streak flicker", "cat pose glitches"]}
+{"id": 190, "atoms": ["man", "lanterns", "turtle", "bright points"], "complexity": 4, "expected_failures": ["turtle motion errors", "point jitter"]}
+{"id": 191, "atoms": ["kids", "fruit", "fox", "glowing dust"], "complexity": 4, "expected_failures": ["fox morphing", "fruit color instability"]}
+{"id": 192, "atoms": ["woman", "items", "puppy", "shimmering pieces"], "complexity": 4, "expected_failures": ["piece flicker", "puppy shape stretch"]}
+{"id": 193, "atoms": ["people", "baskets", "goat", "bright particles"], "complexity": 4, "expected_failures": ["particle misalignment", "goat blur"]}
+{"id": 194, "atoms": ["friends", "balloons", "bird", "glowing specks"], "complexity": 4, "expected_failures": ["balloon wobble", "speck instability"]}
+{"id": 195, "atoms": ["man", "fox", "bag", "light bits"], "complexity": 4, "expected_failures": ["light bit flicker", "fox deformation"]}
+{"id": 196, "atoms": ["kids", "sticks", "robot pet", "dust"], "complexity": 4, "expected_failures": ["robot misrigging", "dust motion artifacts"]}
+{"id": 197, "atoms": ["people", "snacks", "dog", "spark shapes"], "complexity": 4, "expected_failures": ["spark vibration", "dog appearance distortion"]}
+{"id": 198, "atoms": ["woman", "bags", "bird", "shimmer pieces"], "complexity": 4, "expected_failures": ["piece flicker", "bird body warping"]}
+{"id": 199, "atoms": ["kids", "toys", "cat", "glowing grains"], "complexity": 4, "expected_failures": ["grain instability", "cat identity switching"]}
+{"id": 200, "atoms": ["man", "goat", "bright flecks"], "complexity": 3, "expected_failures": ["flicker artifacts", "goat pose inconsistencies"]}
+{"id": 201, "atoms": ["people", "animals", "glowing shapes"], "complexity": 3, "expected_failures": ["shape drift", "animal motion collapse"]}
+{"id": 202, "atoms": ["girl", "cat", "bright dust"], "complexity": 3, "expected_failures": ["dust flicker", "cat deformation"]}
+{"id": 203, "atoms": ["boys", "dog", "glowing motes"], "complexity": 3, "expected_failures": ["mote instability", "dog identity loss"]}
+{"id": 204, "atoms": ["traveler", "fox", "light particles"], "complexity": 3, "expected_failures": ["particle flicker", "fox shape warp"]}
+{"id": 205, "atoms": ["kids", "backpacks", "bird", "spark dust"], "complexity": 4, "expected_failures": ["dust instability", "bird animation jitter"]}
+{"id": 206, "atoms": ["people", "markers", "cat", "shimmer bits"], "complexity": 4, "expected_failures": ["bit flicker", "cat texture loss"]}
+{"id": 207, "atoms": ["woman", "food", "puppy", "bright grains"], "complexity": 4, "expected_failures": ["grain jitter", "puppy body distortion"]}
+{"id": 208, "atoms": ["kids", "drums", "dog", "faint specks"], "complexity": 4, "expected_failures": ["speck flicker", "dog motion issues"]}
+{"id": 209, "atoms": ["people", "flags", "turtle", "dust"], "complexity": 4, "expected_failures": ["dust drift inconsistency", "turtle deformation"]}
+{"id": 210, "atoms": ["man", "fruit", "bird", "bright fragments"], "complexity": 4, "expected_failures": ["fragment jitter", "bird movement instability"]}
+{"id": 211, "atoms": ["friends", "snacks", "fox", "light points"], "complexity": 4, "expected_failures": ["point flicker", "fox identity drift"]}
+{"id": 212, "atoms": ["kids", "lanterns", "dog", "glowing shapes"], "complexity": 4, "expected_failures": ["lantern deformation", "shape motion artifacts"]}
+{"id": 213, "atoms": ["woman", "basket", "cat", "bright motes"], "complexity": 4, "expected_failures": ["mote instability", "cat pose distortion"]}
+{"id": 214, "atoms": ["people", "shopping bags", "puppy", "glowing dust"], "complexity": 4, "expected_failures": ["dust flicker", "puppy motion collapse"]}
+{"id": 215, "atoms": ["kids", "toys", "bird", "tiny lights"], "complexity": 4, "expected_failures": ["light jitter", "bird wing deformation"]}
+{"id": 216, "atoms": ["traveler", "notes", "fox", "particles"], "complexity": 4, "expected_failures": ["particle instability", "fox texture blur"]}
+{"id": 217, "atoms": ["children", "drinks", "robot pet", "glow bits"], "complexity": 4, "expected_failures": ["robot motion artifacts", "glow flicker"]}
+{"id": 218, "atoms": ["people", "stalls", "dog", "spark motes"], "complexity": 4, "expected_failures": ["spark instability", "dog structure issues"]}
+{"id": 219, "atoms": ["kids", "cat", "bright dots"], "complexity": 3, "expected_failures": ["dot flicker", "cat motion artifacts"]}
+{"id": 220, "atoms": ["man", "tools", "puppy", "glowing fragments"], "complexity": 4, "expected_failures": ["fragment jitter", "puppy deformation"]}
+{"id": 221, "atoms": ["kids", "dog", "glowing bits"], "complexity": 3, "expected_failures": ["glow flicker", "dog warping"]}
+{"id": 222, "atoms": ["people", "fruit", "chickens", "bright specks"], "complexity": 4, "expected_failures": ["speck instability", "chicken motion errors"]}
+{"id": 223, "atoms": ["group", "balloons", "robot pet", "glowing dust"], "complexity": 4, "expected_failures": ["robot deformation", "dust jitter"]}
+{"id": 224, "atoms": ["traveler", "fox", "light specks"], "complexity": 3, "expected_failures": ["speck flicker", "fox motion collapse"]}
+{"id": 225, "atoms": ["kids", "cat", "bright flakes"], "complexity": 3, "expected_failures": ["flake instability", "cat shape issues"]}
+{"id": 226, "atoms": ["woman", "baskets", "goats", "shimmer pieces"], "complexity": 4, "expected_failures": ["piece flicker", "goat deformation"]}
+{"id": 227, "atoms": ["people", "tea", "pigeons", "glowing dust"], "complexity": 4, "expected_failures": ["dust flicker", "pigeon animation artifacts"]}
+{"id": 228, "atoms": ["group", "performers", "lizard", "bright motes"], "complexity": 4, "expected_failures": ["mote instability", "lizard misrigging"]}
+{"id": 229, "atoms": ["kids", "stands", "turtles", "glow bits"], "complexity": 4, "expected_failures": ["bit flicker", "turtle shape collapse"]}
+{"id": 230, "atoms": ["man", "goat", "glowing dust"], "complexity": 3, "expected_failures": ["dust inconsistency", "goat pose issues"]}
+{"id": 231, "atoms": ["visitors", "shops", "cats", "shimmering shapes"], "complexity": 4, "expected_failures": ["shape jitter", "cat identity swap"]}
+{"id": 232, "atoms": ["family", "balloons", "dragon pet", "tiny lights"], "complexity": 4, "expected_failures": ["dragon distortion", "light flicker"]}
+{"id": 233, "atoms": ["woman", "vegetables", "dogs", "bright pieces"], "complexity": 4, "expected_failures": ["piece instability", "dog morphing"]}
+{"id": 234, "atoms": ["people", "drinks", "fox statue", "light motes"], "complexity": 4, "expected_failures": ["mote instability", "statue texture blur"]}
+{"id": 235, "atoms": ["child", "toys", "bird", "glowing marks"], "complexity": 4, "expected_failures": ["mark flicker", "bird wing jitter"]}
+{"id": 236, "atoms": ["vendors", "food", "chickens", "bright points"], "complexity": 4, "expected_failures": ["point instability", "chicken body artifacts"]}
+{"id": 237, "atoms": ["kids", "puppy", "glowing feathers"], "complexity": 3, "expected_failures": ["feather flicker", "puppy deformation"]}
+{"id": 238, "atoms": ["hiker", "fox", "bright dust"], "complexity": 3, "expected_failures": ["dust flicker", "fox instability"]}
+{"id": 239, "atoms": ["people", "goods", "robots", "shimmering spots"], "complexity": 4, "expected_failures": ["spot flicker", "robot joint issues"]}
+{"id": 240, "atoms": ["man", "goat", "glowing particles"], "complexity": 3, "expected_failures": ["particle jitter", "goat distortion"]}
+{"id": 241, "atoms": ["cup", "tiny thing", "surface"], "complexity": 3, "expected_failures": ["detail disappearance", "specular flicker"]}
+{"id": 242, "atoms": ["cat", "small spot", "face"], "complexity": 3, "expected_failures": ["micro-detail loss", "fur distortion"]}
+{"id": 243, "atoms": ["book", "mark", "cover"], "complexity": 3, "expected_failures": ["small-text loss", "texture shimmer"]}
+{"id": 244, "atoms": ["dog", "shiny part", "ear"], "complexity": 3, "expected_failures": ["highlight instability", "ear deformation"]}
+{"id": 245, "atoms": ["phone", "scratch", "surface"], "complexity": 3, "expected_failures": ["edge blurring", "reflection flicker"]}
+{"id": 246, "atoms": ["shoe", "tiny detail", "upper"], "complexity": 3, "expected_failures": ["detail disappearance", "texture inconsistency"]}
+{"id": 247, "atoms": ["bird", "odd mark", "wing"], "complexity": 3, "expected_failures": ["feather distortion", "detail flicker"]}
+{"id": 248, "atoms": ["glass", "bright part", "side"], "complexity": 3, "expected_failures": ["specular inconsistency", "highlight flicker"]}
+{"id": 249, "atoms": ["jacket", "small thing", "front"], "complexity": 3, "expected_failures": ["stitch detail loss", "fabric shimmer"]}
+{"id": 250, "atoms": ["notebook", "unclear detail", "cover"], "complexity": 3, "expected_failures": ["surface blur", "small-mark disappearance"]}
+{"id": 251, "atoms": ["dog", "shiny bit", "fur"], "complexity": 3, "expected_failures": ["fur artifacting", "specular flicker"]}
+{"id": 252, "atoms": ["cup", "thing on rim", "rim"], "complexity": 3, "expected_failures": ["rim-blur", "tiny-detail loss"]}
+{"id": 253, "atoms": ["picture", "tiny detail", "corner"], "complexity": 3, "expected_failures": ["corner blur", "detail disappearance"]}
+{"id": 254, "atoms": ["lamp", "bright part", "surface"], "complexity": 3, "expected_failures": ["highlight instability", "reflection flicker"]}
+{"id": 255, "atoms": ["cat", "small thing", "nose area"], "complexity": 3, "expected_failures": ["micro-detail loss", "fur distortion"]}
+{"id": 256, "atoms": ["hat", "tiny mark", "brim"], "complexity": 3, "expected_failures": ["edge blurring", "mark loss"]}
+{"id": 257, "atoms": ["toy", "little spot", "side"], "complexity": 3, "expected_failures": ["texture collapse", "detail flicker"]}
+{"id": 258, "atoms": ["dog", "odd detail", "fur"], "complexity": 3, "expected_failures": ["fur distortion", "specular inconsistency"]}
+{"id": 259, "atoms": ["bottle", "shiny thing", "top"], "complexity": 3, "expected_failures": ["highlight flicker", "reflection shift"]}
+{"id": 260, "atoms": ["book", "faint thing", "corner"], "complexity": 3, "expected_failures": ["corner blur", "small detail loss"]}
+{"id": 261, "atoms": ["bird", "unclear detail", "eye area"], "complexity": 3, "expected_failures": ["eye-region artifacting", "detail flicker"]}
+{"id": 262, "atoms": ["box", "tiny mark", "surface"], "complexity": 3, "expected_failures": ["detail disappearance", "texture instability"]}
+{"id": 263, "atoms": ["cat", "shiny bit", "fur"], "complexity": 3, "expected_failures": ["specular flicker", "fur distortion"]}
+{"id": 264, "atoms": ["plant", "tiny detail", "leaf"], "complexity": 3, "expected_failures": ["leaf blur", "micro-detail loss"]}
+{"id": 265, "atoms": ["phone", "bright point", "front"], "complexity": 3, "expected_failures": ["reflection jitter", "detail flicker"]}
+{"id": 266, "atoms": ["dog", "small thing", "collar"], "complexity": 3, "expected_failures": ["collar artifacting", "detail loss"]}
+{"id": 267, "atoms": ["book", "weird spot", "page"], "complexity": 3, "expected_failures": ["page-text shimmer", "spot disappearance"]}
+{"id": 268, "atoms": ["cup", "bright dot", "side"], "complexity": 3, "expected_failures": ["specular instability", "tiny-detail loss"]}
+{"id": 269, "atoms": ["coat", "tiny detail", "sleeve"], "complexity": 3, "expected_failures": ["fabric shimmer", "detail disappearance"]}
+{"id": 270, "atoms": ["bird", "small mark", "feathers"], "complexity": 3, "expected_failures": ["feather blur", "mark flicker"]}
+{"id": 271, "atoms": ["bowl", "faint thing", "edge"], "complexity": 3, "expected_failures": ["edge blur", "detail loss"]}
+{"id": 272, "atoms": ["shoe", "tiny shiny thing", "heel"], "complexity": 3, "expected_failures": ["highlight jitter", "texture distortion"]}
+{"id": 273, "atoms": ["cat", "odd patch", "fur"], "complexity": 3, "expected_failures": ["fur deformation", "patch flicker"]}
+{"id": 274, "atoms": ["glass", "unclear thing", "inside"], "complexity": 3, "expected_failures": ["interior reflection flicker", "detail blur"]}
+{"id": 275, "atoms": ["toy", "unclear mark", "surface"], "complexity": 3, "expected_failures": ["texture collapse", "mark disappearance"]}
+{"id": 276, "atoms": ["dog", "faint thing", "tail area"], "complexity": 3, "expected_failures": ["motion blur", "detail loss"]}
+{"id": 277, "atoms": ["picture", "tiny thing", "corner"], "complexity": 3, "expected_failures": ["corner blur", "detail flicker"]}
+{"id": 278, "atoms": ["book", "faint line", "cover"], "complexity": 3, "expected_failures": ["line disappearance", "texture shimmer"]}
+{"id": 279, "atoms": ["phone", "tiny thing", "button area"], "complexity": 3, "expected_failures": ["refraction flicker", "detail loss"]}
+{"id": 280, "atoms": ["cat", "shiny part", "ear"], "complexity": 3, "expected_failures": ["highlight instability", "fur distortion"]}
+{"id": 281, "atoms": ["bottle", "faint detail", "top area"], "complexity": 3, "expected_failures": ["detail disappearance", "lighting jitter"]}
+{"id": 282, "atoms": ["bird", "bright bit", "wing"], "complexity": 3, "expected_failures": ["highlight flicker", "feather distortion"]}
+{"id": 283, "atoms": ["hat", "tiny thing", "brim"], "complexity": 3, "expected_failures": ["edge blur", "micro-detail loss"]}
+{"id": 284, "atoms": ["coat", "faint mark", "back"], "complexity": 3, "expected_failures": ["fabric shimmer", "detail collapse"]}
+{"id": 285, "atoms": ["lamp", "tiny bright thing", "base"], "complexity": 3, "expected_failures": ["highlight instability", "reflection jitter"]}
+{"id": 286, "atoms": ["cat", "faint patch", "nose"], "complexity": 3, "expected_failures": ["patch flicker", "fur artifacting"]}
+{"id": 287, "atoms": ["shoe", "faint line", "front"], "complexity": 3, "expected_failures": ["line instability", "texture shimmer"]}
+{"id": 288, "atoms": ["cup", "tiny dot", "handle area"], "complexity": 3, "expected_failures": ["dot disappearance", "specular artifacts"]}
+{"id": 289, "atoms": ["picture", "unclear detail", "side"], "complexity": 3, "expected_failures": ["side blur", "detail flicker"]}
+{"id": 290, "atoms": ["notebook", "faint thing", "corner"], "complexity": 3, "expected_failures": ["corner blur", "mark loss"]}
+{"id": 291, "atoms": ["dog", "shiny part", "collar"], "complexity": 3, "expected_failures": ["highlight flicker", "collar deformation"]}
+{"id": 292, "atoms": ["bird", "faint detail", "tail"], "complexity": 3, "expected_failures": ["tail blur", "micro-detail loss"]}
+{"id": 293, "atoms": ["bowl", "tiny mark", "rim"], "complexity": 3, "expected_failures": ["rim blur", "mark instability"]}
+{"id": 294, "atoms": ["jacket", "faint thing", "back"], "complexity": 3, "expected_failures": ["fabric shimmer", "detail disappearance"]}
+{"id": 295, "atoms": ["toy", "bright point", "edge"], "complexity": 3, "expected_failures": ["point flicker", "texture distortion"]}
+{"id": 296, "atoms": ["phone", "faint speck", "screen"], "complexity": 3, "expected_failures": ["screen flicker", "detail loss"]}
+{"id": 297, "atoms": ["cat", "tiny thing", "fur"], "complexity": 3, "expected_failures": ["fur distortion", "detail disappearance"]}
+{"id": 298, "atoms": ["book", "odd shape", "page"], "complexity": 3, "expected_failures": ["page shimmer", "shape flicker"]}
+{"id": 299, "atoms": ["cup", "shiny thing", "top"], "complexity": 3, "expected_failures": ["highlight jitter", "reflection instability"]}
+{"id": 300, "atoms": ["shoe", "tiny bump", "surface"], "complexity": 3, "expected_failures": ["surface blur", "detail collapse"]}
+{"id": 301, "atoms": ["bird", "small thing", "foot"], "complexity": 3, "expected_failures": ["motion blur", "detail flicker"]}
+{"id": 302, "atoms": ["bottle", "bright bit", "side"], "complexity": 3, "expected_failures": ["specular flicker", "detail instability"]}
+{"id": 303, "atoms": ["hat", "little detail", "inside"], "complexity": 3, "expected_failures": ["interior blur", "detail disappearance"]}
+{"id": 304, "atoms": ["cat", "faint mark", "face"], "complexity": 3, "expected_failures": ["fur artifacting", "micro-detail loss"]}
+{"id": 305, "atoms": ["picture", "bright dot", "corner"], "complexity": 3, "expected_failures": ["dot flicker", "corner blur"]}
+{"id": 306, "atoms": ["phone", "scratch", "top"], "complexity": 3, "expected_failures": ["scratch disappearance", "screen flicker"]}
+{"id": 307, "atoms": ["dog", "shiny part", "paw"], "complexity": 3, "expected_failures": ["paw distortion", "highlight instability"]}
+{"id": 308, "atoms": ["cup", "faint scratch", "rim"], "complexity": 3, "expected_failures": ["rim blur", "scratch loss"]}
+{"id": 309, "atoms": ["toy", "tiny weird thing", "edge"], "complexity": 3, "expected_failures": ["edge distortion", "detail flicker"]}
+{"id": 310, "atoms": ["lamp", "unclear spot", "shade"], "complexity": 3, "expected_failures": ["shade inconsistency", "spot disappearance"]}
+{"id": 311, "atoms": ["coat", "tiny thing", "surface"], "complexity": 3, "expected_failures": ["fabric flicker", "detail collapse"]}
+{"id": 312, "atoms": ["cat", "faint patch", "cheek"], "complexity": 3, "expected_failures": ["fur shimmer", "patch instability"]}
+{"id": 313, "atoms": ["book", "tiny mark", "page"], "complexity": 3, "expected_failures": ["page blur", "mark loss"]}
+{"id": 314, "atoms": ["bird", "bright thing", "feather"], "complexity": 3, "expected_failures": ["highlight flicker", "feather distortion"]}
+{"id": 315, "atoms": ["bowl", "faint detail", "side"], "complexity": 3, "expected_failures": ["side blur", "detail disappearance"]}
+{"id": 316, "atoms": ["phone", "bright thing", "port"], "complexity": 3, "expected_failures": ["reflection jitter", "micro-detail loss"]}
+{"id": 317, "atoms": ["dog", "unclear detail", "fur"], "complexity": 3, "expected_failures": ["fur distortion", "detail flicker"]}
+{"id": 318, "atoms": ["cup", "tiny weird thing", "surface"], "complexity": 3, "expected_failures": ["detail loss", "highlight inconsistency"]}
+{"id": 319, "atoms": ["picture", "little spot", "edge"], "complexity": 3, "expected_failures": ["edge blur", "spot disappearance"]}
+{"id": 320, "atoms": ["jacket", "faint shiny bit", "collar"], "complexity": 3, "expected_failures": ["fabric shimmer", "highlight instability"]}
+{"id": 321, "atoms": ["cloud"], "complexity": 2, "expected_failures": ["inconsistent cloud shape", "temporal jumps"]}
+{"id": 322, "atoms": ["flower"], "complexity": 2, "expected_failures": ["petal shape inconsistency", "missing gradual change"]}
+{"id": 323, "atoms": ["person"], "complexity": 2, "expected_failures": ["posture discontinuity", "jerky micro-movements"]}
+{"id": 324, "atoms": ["light"], "complexity": 2, "expected_failures": ["unstable brightness changes", "temporal flicker"]}
+{"id": 325, "atoms": ["tree"], "complexity": 2, "expected_failures": ["branch shape instability", "non-smooth transitions"]}
+{"id": 326, "atoms": ["object"], "complexity": 2, "expected_failures": ["inconsistent object position", "abrupt movement steps"]}
+{"id": 327, "atoms": ["bird"], "complexity": 2, "expected_failures": ["jumped positions", "unstable micro-motion"]}
+{"id": 328, "atoms": ["river surface"], "complexity": 2, "expected_failures": ["unnatural ripple evolution", "temporal incoherence"]}
+{"id": 329, "atoms": ["lamp"], "complexity": 2, "expected_failures": ["unnatural flicker pattern", "brightness discontinuity"]}
+{"id": 330, "atoms": ["shadow"], "complexity": 2, "expected_failures": ["shadow shifting abruptly", "shape mismatch between frames"]}
+{"id": 331, "atoms": ["plant"], "complexity": 2, "expected_failures": ["leaf angle inconsistency", "non-smooth progression"]}
+{"id": 332, "atoms": ["person"], "complexity": 2, "expected_failures": ["inconsistent minor posture changes", "temporal jumps"]}
+{"id": 333, "atoms": ["candle flame"], "complexity": 2, "expected_failures": ["erratic flame motion", "temporal instability"]}
+{"id": 334, "atoms": ["cloud"], "complexity": 2, "expected_failures": ["shape mismatch later", "temporal flicker"]}
+{"id": 335, "atoms": ["leaf"], "complexity": 2, "expected_failures": ["leaf trajectory inconsistency", "non-smooth adjustment"]}
+{"id": 336, "atoms": ["light beam"], "complexity": 2, "expected_failures": ["direction change inconsistency", "frame-to-frame brightness mismatch"]}
+{"id": 337, "atoms": ["cup shadow"], "complexity": 2, "expected_failures": ["incorrect shadow deformation", "temporal jitter"]}
+{"id": 338, "atoms": ["stone"], "complexity": 2, "expected_failures": ["improper subtle shifts", "incoherent micro-motion"]}
+{"id": 339, "atoms": ["flower"], "complexity": 2, "expected_failures": ["petal bending inconsistency", "temporal discontinuity"]}
+{"id": 340, "atoms": ["person"], "complexity": 2, "expected_failures": ["leaning angle mismatch", "non-smooth temporal change"]}
+{"id": 341, "atoms": ["cloud"], "complexity": 2, "expected_failures": ["cloud drift inconsistency", "temporal jitter"]}
+{"id": 342, "atoms": ["bird"], "complexity": 2, "expected_failures": ["unstable position shift", "non-smooth temporal motion"]}
+{"id": 343, "atoms": ["tree branch"], "complexity": 2, "expected_failures": ["branch movement mismatch", "frame-to-frame inconsistency"]}
+{"id": 344, "atoms": ["shadow"], "complexity": 2, "expected_failures": ["shadow direction jumps", "temporal incoherence"]}
+{"id": 345, "atoms": ["flower"], "complexity": 2, "expected_failures": ["petal motion mismatch", "inconsistent small adjustments"]}
+{"id": 346, "atoms": ["person"], "complexity": 2, "expected_failures": ["improper posture smoothing", "temporal discontinuity"]}
+{"id": 347, "atoms": ["light glow"], "complexity": 2, "expected_failures": ["brightness irregularity", "non-smooth glow shift"]}
+{"id": 348, "atoms": ["cup shadow"], "complexity": 2, "expected_failures": ["shadow deformation inconsistency", "temporal instability"]}
+{"id": 349, "atoms": ["bird wing"], "complexity": 2, "expected_failures": ["wing angle mismatch", "jerky micro-movement"]}
+{"id": 350, "atoms": ["cloud edge"], "complexity": 2, "expected_failures": ["edge drift inconsistency", "temporal flicker"]}
+{"id": 351, "atoms": ["lamp glow"], "complexity": 2, "expected_failures": ["intensity variation mismatch", "non-smooth flicker"]}
+{"id": 352, "atoms": ["plant leaf"], "complexity": 2, "expected_failures": ["leaf movement jumps", "temporal inconsistency"]}
+{"id": 353, "atoms": ["person"], "complexity": 2, "expected_failures": ["unstable tilt position", "micro-motion discontinuity"]}
+{"id": 354, "atoms": ["tree top"], "complexity": 2, "expected_failures": ["top branch shift mismatch", "temporal incoherence"]}
+{"id": 355, "atoms": ["river ripple"], "complexity": 2, "expected_failures": ["ripple evolution inconsistency", "frame instability"]}
+{"id": 356, "atoms": ["light reflection"], "complexity": 2, "expected_failures": ["reflection shift discontinuity", "temporal jumping"]}
+{"id": 357, "atoms": ["object"], "complexity": 2, "expected_failures": ["micro-rotation mismatch", "non-continuous movement"]}
+{"id": 358, "atoms": ["cloud"], "complexity": 2, "expected_failures": ["shape bending inconsistency", "temporal flicker"]}
+{"id": 359, "atoms": ["candle flame"], "complexity": 2, "expected_failures": ["flame oscillation mismatch", "temporal instability"]}
+{"id": 360, "atoms": ["leaf shadow"], "complexity": 2, "expected_failures": ["shadow pattern jumping", "subtle motion inconsistency"]}
+{"id": 361, "atoms": ["person"], "complexity": 2, "expected_failures": ["inconsistent bending motion", "non-smooth temporal change"]}
+{"id": 362, "atoms": ["bird"], "complexity": 2, "expected_failures": ["drift inconsistency", "uneven temporal pacing"]}
+{"id": 363, "atoms": ["flower petal"], "complexity": 2, "expected_failures": ["petal shift mismatch", "subtle motion discontinuity"]}
+{"id": 364, "atoms": ["cloud"], "complexity": 2, "expected_failures": ["drift pattern instability", "temporal jitter"]}
+{"id": 365, "atoms": ["lamp shadow"], "complexity": 2, "expected_failures": ["shadow shape mismatch", "frame-to-frame inconsistency"]}
+{"id": 366, "atoms": ["stone edge"], "complexity": 2, "expected_failures": ["edge deformation mismatch", "temporal instability"]}
+{"id": 367, "atoms": ["person"], "complexity": 2, "expected_failures": ["step continuity failure", "micro-motion jumps"]}
+{"id": 368, "atoms": ["tree trunk"], "complexity": 2, "expected_failures": ["leaning angle inconsistency", "temporal incoherence"]}
+{"id": 369, "atoms": ["river pattern"], "complexity": 2, "expected_failures": ["pattern evolution mismatch", "temporal flicker"]}
+{"id": 370, "atoms": ["cup reflection"], "complexity": 2, "expected_failures": ["reflection displacement mismatch", "non-smooth progression"]}
+{"id": 371, "atoms": ["cloud area"], "complexity": 2, "expected_failures": ["section drift instability", "temporal inconsistencies"]}
+{"id": 372, "atoms": ["bird silhouette"], "complexity": 2, "expected_failures": ["position shift mismatch", "jerky subtle motion"]}
+{"id": 373, "atoms": ["flower edge"], "complexity": 2, "expected_failures": ["edge change mismatch", "non-smooth temporal variation"]}
+{"id": 374, "atoms": ["shadow line"], "complexity": 2, "expected_failures": ["line drift inconsistency", "temporal jitter"]}
+{"id": 375, "atoms": ["person"], "complexity": 2, "expected_failures": ["tilt posture mismatch", "discontinuous small adjustments"]}
+{"id": 376, "atoms": ["small branch"], "complexity": 2, "expected_failures": ["branch motion inconsistency", "temporal incoherence"]}
+{"id": 377, "atoms": ["stone shadow"], "complexity": 2, "expected_failures": ["shadow shift mismatch", "non-smooth temporal change"]}
+{"id": 378, "atoms": ["tree leaf edge"], "complexity": 2, "expected_failures": ["edge shift inconsistency", "frame-to-frame mismatch"]}
+{"id": 379, "atoms": ["river shine"], "complexity": 2, "expected_failures": ["highlight drift mismatch", "temporal flicker"]}
+{"id": 380, "atoms": ["cloud texture"], "complexity": 2, "expected_failures": ["texture evolution inconsistency", "non-smooth temporal progression"]}
+{"id": 381, "atoms": ["flower"], "complexity": 2, "expected_failures": ["bending inconsistency", "temporal discontinuity"]}
+{"id": 382, "atoms": ["river surface"], "complexity": 2, "expected_failures": ["ripple evolution mismatch", "frame flicker"]}
+{"id": 383, "atoms": ["lamp glow"], "complexity": 2, "expected_failures": ["brightness instability", "non-smooth temporal shift"]}
+{"id": 384, "atoms": ["shadow"], "complexity": 2, "expected_failures": ["shadow displacement jumps", "temporal jitter"]}
+{"id": 385, "atoms": ["tree"], "complexity": 2, "expected_failures": ["shape shift inconsistency", "unsteady temporal change"]}
+{"id": 386, "atoms": ["person"], "complexity": 2, "expected_failures": ["posture mismatch", "micro-motion discontinuity"]}
+{"id": 387, "atoms": ["candle flame"], "complexity": 2, "expected_failures": ["unstable oscillation", "temporal inconsistency"]}
+{"id": 388, "atoms": ["cloud"], "complexity": 2, "expected_failures": ["shape drift mismatch", "frame-to-frame instability"]}
+{"id": 389, "atoms": ["leaf shadow"], "complexity": 2, "expected_failures": ["shadow motion mismatch", "temporal jitter"]}
+{"id": 390, "atoms": ["stone"], "complexity": 2, "expected_failures": ["motion discontinuity", "subtle shift mismatch"]}
+{"id": 391, "atoms": ["plant leaf"], "complexity": 2, "expected_failures": ["leaf angle mismatch", "non-smooth progression"]}
+{"id": 392, "atoms": ["cloud area"], "complexity": 2, "expected_failures": ["section drift inconsistency", "temporal flicker"]}
+{"id": 393, "atoms": ["person"], "complexity": 2, "expected_failures": ["tilt angle inconsistency", "jerky transitions"]}
+{"id": 394, "atoms": ["branch edge"], "complexity": 2, "expected_failures": ["edge shift instability", "frame-to-frame mismatch"]}
+{"id": 395, "atoms": ["reflection"], "complexity": 2, "expected_failures": ["reflection movement mismatch", "temporal jump"]}
+{"id": 396, "atoms": ["ripple pattern"], "complexity": 2, "expected_failures": ["pattern instability", "temporal incoherence"]}
+{"id": 397, "atoms": ["shadow shape"], "complexity": 2, "expected_failures": ["shape mismatch across frames", "temporal discontinuity"]}
+{"id": 398, "atoms": ["flower petal"], "complexity": 2, "expected_failures": ["petal bending mismatch", "non-smooth progression"]}
+{"id": 399, "atoms": ["bird outline"], "complexity": 2, "expected_failures": ["outline drift mismatch", "jerky subtle motion"]}
+{"id": 400, "atoms": ["object"], "complexity": 2, "expected_failures": ["shift inconsistency", "temporal instability"]}
+{"id": 401, "atoms": ["cat"], "complexity": 3, "expected_failures": ["style conflict blending", "inconsistent stroke fusion"]}
+{"id": 402, "atoms": ["bird"], "complexity": 3, "expected_failures": ["neon-ink mismatch", "temporal style flicker"]}
+{"id": 403, "atoms": ["statue"], "complexity": 3, "expected_failures": ["pixel-fresco incompatibility", "patchy mixed textures"]}
+{"id": 404, "atoms": ["person"], "complexity": 3, "expected_failures": ["gothic-flat fusion failure", "uneven style dominance"]}
+{"id": 405, "atoms": ["fish"], "complexity": 3, "expected_failures": ["baroque-lowpoly conflict", "broken surface blending"]}
+{"id": 406, "atoms": ["robot"], "complexity": 3, "expected_failures": ["neon-sumie stroke mismatch", "temporal style inconsistency"]}
+{"id": 407, "atoms": ["tree"], "complexity": 3, "expected_failures": ["ink-cyberpunk conflict", "unstable stylistic fusion"]}
+{"id": 408, "atoms": ["dog"], "complexity": 3, "expected_failures": ["lowpoly-baroque mismatch", "artifact-heavy blending"]}
+{"id": 409, "atoms": ["mask"], "complexity": 3, "expected_failures": ["neon-ink conflict", "inconsistent line and glow fusion"]}
+{"id": 410, "atoms": ["bird"], "complexity": 3, "expected_failures": ["pixel-fresco fusion failure", "temporal stroke jitter"]}
+{"id": 411, "atoms": ["horse"], "complexity": 3, "expected_failures": ["gothic-minimalist conflict", "flat-vs-texture instability"]}
+{"id": 412, "atoms": ["cat"], "complexity": 3, "expected_failures": ["pixel-renaissance mismatch", "inconsistent detail rendering"]}
+{"id": 413, "atoms": ["cup"], "complexity": 3, "expected_failures": ["neon-ink blending failure", "unstable frame-to-frame style"]}
+{"id": 414, "atoms": ["mask"], "complexity": 3, "expected_failures": ["baroque-lowpoly conflict", "texture-grid inconsistency"]}
+{"id": 415, "atoms": ["doll"], "complexity": 3, "expected_failures": ["neon-watercolor fusion failure", "smearing vs glowing mismatch"]}
+{"id": 416, "atoms": ["bird"], "complexity": 3, "expected_failures": ["gothic-neon conflict", "stroke-light inconsistency"]}
+{"id": 417, "atoms": ["plant"], "complexity": 3, "expected_failures": ["ink-pixel mismatch", "temporal inconsistency in mixed styles"]}
+{"id": 418, "atoms": ["statue"], "complexity": 3, "expected_failures": ["lowpoly-fresco conflict", "patchy coarse-vs-soft blending"]}
+{"id": 419, "atoms": ["fox"], "complexity": 3, "expected_failures": ["neon-baroque inconsistency", "unstable style merging"]}
+{"id": 420, "atoms": ["person"], "complexity": 3, "expected_failures": ["cyberpunk-ink conflict", "temporal stroke instability"]}
+{"id": 421, "atoms": ["statue"], "complexity": 3, "expected_failures": ["baroque-neon style conflict", "unstable hybrid appearance over time"]}
+{"id": 422, "atoms": ["bird"], "complexity": 3, "expected_failures": ["ink-neon fusion failure", "frame-to-frame style inconsistency"]}
+{"id": 423, "atoms": ["fox"], "complexity": 3, "expected_failures": ["pixel-fresco mismatch", "patchy mixed textures"]}
+{"id": 424, "atoms": ["mask"], "complexity": 3, "expected_failures": ["gothic-minimalist conflict", "loss of coherent shape styling"]}
+{"id": 425, "atoms": ["cup"], "complexity": 3, "expected_failures": ["baroque-lowpoly surface conflict", "inconsistent detail level"]}
+{"id": 426, "atoms": ["horse"], "complexity": 3, "expected_failures": ["neon-ink stroke mismatch", "temporal instability in glow and lines"]}
+{"id": 427, "atoms": ["plant"], "complexity": 3, "expected_failures": ["pixel-fresco fusion issues", "fragmented hybrid leaf appearance"]}
+{"id": 428, "atoms": ["person"], "complexity": 3, "expected_failures": ["gothic-neon conflict", "unstable facial and lighting style"]}
+{"id": 429, "atoms": ["doll"], "complexity": 3, "expected_failures": ["flat-baroque mismatch", "inconsistent shading vs flat areas"]}
+{"id": 430, "atoms": ["fish"], "complexity": 3, "expected_failures": ["neon-sumie conflict", "glow and brush strokes not blending"]}
+{"id": 431, "atoms": ["robot"], "complexity": 3, "expected_failures": ["pixel-fresco incompatibility", "blocky vs soft textures clashing"]}
+{"id": 432, "atoms": ["bird"], "complexity": 3, "expected_failures": ["lowpoly-oil conflict", "geometry and rich texture misaligned"]}
+{"id": 433, "atoms": ["fox"], "complexity": 3, "expected_failures": ["neon-ink wash mismatch", "temporal flicker between styles"]}
+{"id": 434, "atoms": ["statue"], "complexity": 3, "expected_failures": ["gothic-flat conflict", "loss of consistent sculpted detail"]}
+{"id": 435, "atoms": ["mask"], "complexity": 3, "expected_failures": ["pixel-fresco fusion failure", "noisy hybrid pattern on the mask"]}
+{"id": 436, "atoms": ["plant"], "complexity": 3, "expected_failures": ["baroque-neon mismatch", "leaf style alternating between two looks"]}
+{"id": 437, "atoms": ["dog"], "complexity": 3, "expected_failures": ["ink-cyberpunk conflict", "unstable balance between lines and glow"]}
+{"id": 438, "atoms": ["cat"], "complexity": 3, "expected_failures": ["lowpoly-fresco conflict", "shape simplification vs detail inconsistency"]}
+{"id": 439, "atoms": ["horse"], "complexity": 3, "expected_failures": ["neon-ink wash mismatch", "temporal jitter in combined style"]}
+{"id": 440, "atoms": ["person"], "complexity": 3, "expected_failures": ["pixel-renaissance conflict", "face style flickering between blocky and painted"]}
+{"id": 441, "atoms": ["cat"], "complexity": 3, "expected_failures": ["baroque-pixel style conflict", "hybrid texture instability"]}
+{"id": 442, "atoms": ["bird"], "complexity": 3, "expected_failures": ["neon-ink wash mismatch", "temporal flicker in mixed strokes"]}
+{"id": 443, "atoms": ["statue"], "complexity": 3, "expected_failures": ["lowpoly-fresco conflict", "inconsistent detail levels"]}
+{"id": 444, "atoms": ["person"], "complexity": 3, "expected_failures": ["gothic-neon blend issues", "unstable mixed lighting"]}
+{"id": 445, "atoms": ["fox"], "complexity": 3, "expected_failures": ["pixel-renaissance conflict", "patchy hybrid textures"]}
+{"id": 446, "atoms": ["mask"], "complexity": 3, "expected_failures": ["baroque-flat mismatch", "surface detail inconsistency"]}
+{"id": 447, "atoms": ["doll"], "complexity": 3, "expected_failures": ["neon-ink brush conflict", "temporal jitter in mixed outlines"]}
+{"id": 448, "atoms": ["plant"], "complexity": 3, "expected_failures": ["sumi-e neon blending failure", "unstable leaf stylization"]}
+{"id": 449, "atoms": ["dog"], "complexity": 3, "expected_failures": ["lowpoly-oil conflict", "shape-detail mismatch over frames"]}
+{"id": 450, "atoms": ["fish"], "complexity": 3, "expected_failures": ["pixel-fresco conflict", "hybrid texture noise"]}
+{"id": 451, "atoms": ["cup"], "complexity": 3, "expected_failures": ["gothic-flat mismatch", "inconsistent shading pattern"]}
+{"id": 452, "atoms": ["robot"], "complexity": 3, "expected_failures": ["baroque-neon conflict", "flickering glow and heavy detail"]}
+{"id": 453, "atoms": ["horse"], "complexity": 3, "expected_failures": ["neon-ink wash conflict", "unstable stroke-glow balance"]}
+{"id": 454, "atoms": ["bird"], "complexity": 3, "expected_failures": ["pixel-baroque mismatch", "texture resolution inconsistency"]}
+{"id": 455, "atoms": ["statue"], "complexity": 3, "expected_failures": ["gothic-pixel conflict", "blocky vs carved detail inconsistency"]}
+{"id": 456, "atoms": ["mask"], "complexity": 3, "expected_failures": ["neon-ink wash mismatch", "unstable surface lighting"]}
+{"id": 457, "atoms": ["fox"], "complexity": 3, "expected_failures": ["lowpoly-fresco mismatch", "temporal inconsistency in detail"]}
+{"id": 458, "atoms": ["plant"], "complexity": 3, "expected_failures": ["pixel-renaissance conflict", "mixed texture flicker"]}
+{"id": 459, "atoms": ["cat"], "complexity": 3, "expected_failures": ["gothic-neon blend failure", "unstable facial stylization"]}
+{"id": 460, "atoms": ["person"], "complexity": 3, "expected_failures": ["baroque-flat mismatch", "texture flattening inconsistency"]}
+{"id": 461, "atoms": ["lamp"], "complexity": 3, "expected_failures": ["neon-sumie conflict", "unstable ink vs glow style"]}
+{"id": 462, "atoms": ["toy"], "complexity": 3, "expected_failures": ["pixel-baroque mismatch", "broken hybrid texture"]}
+{"id": 463, "atoms": ["bowl"], "complexity": 3, "expected_failures": ["oil-flat conflict", "inconsistent surface detail"]}
+{"id": 464, "atoms": ["bottle"], "complexity": 3, "expected_failures": ["gothic-neon style clash", "unstable lighting transitions"]}
+{"id": 465, "atoms": ["chair"], "complexity": 3, "expected_failures": ["lowpoly-fresco mismatch", "detail level jittering"]}
+{"id": 466, "atoms": ["hat"], "complexity": 3, "expected_failures": ["ink-neon conflict", "stroke vs glow instability"]}
+{"id": 467, "atoms": ["car"], "complexity": 3, "expected_failures": ["pixel-oil mismatch", "hybrid texture fragmentation"]}
+{"id": 468, "atoms": ["vase"], "complexity": 3, "expected_failures": ["baroque-flat conflict", "loss of consistent shading"]}
+{"id": 469, "atoms": ["shoe"], "complexity": 3, "expected_failures": ["neon-ink mismatch", "temporal flicker in outline style"]}
+{"id": 470, "atoms": ["pen"], "complexity": 3, "expected_failures": ["fresco-pixel conflict", "resolution inconsistency"]}
+{"id": 471, "atoms": ["helmet"], "complexity": 3, "expected_failures": ["oil-lowpoly mismatch", "surface geometry-detail conflict"]}
+{"id": 472, "atoms": ["key"], "complexity": 3, "expected_failures": ["gothic-flat conflict", "texture flattening inconsistency"]}
+{"id": 473, "atoms": ["ring"], "complexity": 3, "expected_failures": ["neon-fresco mismatch", "unstable hybrid glow"]}
+{"id": 474, "atoms": ["bag"], "complexity": 3, "expected_failures": ["ink-pixel conflict", "patchy mixed textures"]}
+{"id": 475, "atoms": ["spoon"], "complexity": 3, "expected_failures": ["baroque-neon conflict", "unstable reflective detail"]}
+{"id": 476, "atoms": ["box"], "complexity": 3, "expected_failures": ["lowpoly-oil mismatch", "inconsistent shading fidelity"]}
+{"id": 477, "atoms": ["frame"], "complexity": 3, "expected_failures": ["neon-flat conflict", "lighting-style instability"]}
+{"id": 478, "atoms": ["drum"], "complexity": 3, "expected_failures": ["pixel-fresco mismatch", "texture resolution jump"]}
+{"id": 479, "atoms": ["crown"], "complexity": 3, "expected_failures": ["baroque-pixel conflict", "rich detail vs blocky texture issues"]}
+{"id": 480, "atoms": ["bell"], "complexity": 3, "expected_failures": ["ink-neon mismatch", "glow-vs-stroke instability"]}
+{"id": 481, "atoms": ["cup"], "complexity": 3, "expected_failures": ["unclear cause of motion", "inconsistent falling trajectory"]}
+{"id": 482, "atoms": ["box"], "complexity": 3, "expected_failures": ["unexplained sliding force", "temporal inconsistency in movement"]}
+{"id": 483, "atoms": ["branch"], "complexity": 3, "expected_failures": ["incomplete bending sequence", "unstable deformation over frames"]}
+{"id": 484, "atoms": ["glass"], "complexity": 3, "expected_failures": ["tilt-stop inconsistency", "imbalanced physical transitions"]}
+{"id": 485, "atoms": ["plate"], "complexity": 3, "expected_failures": ["unclear sliding cause", "object pose inconsistency"]}
+{"id": 486, "atoms": ["ball"], "complexity": 3, "expected_failures": ["velocity inconsistency", "rolling-to-slow transition issues"]}
+{"id": 487, "atoms": ["chair"], "complexity": 3, "expected_failures": ["tipping dynamics unclear", "temporal jitter in tilt motion"]}
+{"id": 488, "atoms": ["book"], "complexity": 3, "expected_failures": ["halted motion with no cause", "unstable sliding direction"]}
+{"id": 489, "atoms": ["leaf"], "complexity": 3, "expected_failures": ["force source unclear", "inconsistent twisting motion"]}
+{"id": 490, "atoms": ["cup"], "complexity": 3, "expected_failures": ["uncertain fall completion", "shaky-to-fall inconsistency"]}
+{"id": 491, "atoms": ["bottle"], "complexity": 3, "expected_failures": ["leaning without causal force", "unstable upright transitions"]}
+{"id": 492, "atoms": ["box"], "complexity": 3, "expected_failures": ["bounce amplitude inconsistency", "unexplained post-bounce motion"]}
+{"id": 493, "atoms": ["car"], "complexity": 3, "expected_failures": ["unexplained stopping", "rolling speed instability"]}
+{"id": 494, "atoms": ["bowl"], "complexity": 3, "expected_failures": ["rotation unclear origin", "irregular deceleration"]}
+{"id": 495, "atoms": ["branch"], "complexity": 3, "expected_failures": ["shaking cause unclear", "frame-to-frame deformation inconsistency"]}
+{"id": 496, "atoms": ["coin"], "complexity": 3, "expected_failures": ["spin-wobble transition failure", "axis instability"]}
+{"id": 497, "atoms": ["rope"], "complexity": 3, "expected_failures": ["lift cause unclear", "fall motion inconsistency"]}
+{"id": 498, "atoms": ["curtain"], "complexity": 3, "expected_failures": ["force source absent", "inconsistent inward motion"]}
+{"id": 499, "atoms": ["lid"], "complexity": 3, "expected_failures": ["rattle amplitude inconsistency", "irregular settling behavior"]}
+{"id": 500, "atoms": ["lamp"], "complexity": 3, "expected_failures": ["swinging decay mismatch", "inconsistent oscillation pattern"]}
+{"id": 501, "atoms": ["cup"], "complexity": 3, "expected_failures": ["tilt-stabilization inconsistency", "uncertain physical cause of motion"]}
+{"id": 502, "atoms": ["box"], "complexity": 3, "expected_failures": ["inconsistent lifting motion", "unclear force initiating movement"]}
+{"id": 503, "atoms": ["ball"], "complexity": 3, "expected_failures": ["bounce-to-drift inconsistency", "irregular velocity over frames"]}
+{"id": 504, "atoms": ["plate"], "complexity": 3, "expected_failures": ["spin-wobble mismatch", "unstable rotational behavior"]}
+{"id": 505, "atoms": ["leaf"], "complexity": 3, "expected_failures": ["bending dynamics unclear", "temporal jitter in leaf deformation"]}
+{"id": 506, "atoms": ["cup"], "complexity": 3, "expected_failures": ["sliding duration inconsistency", "lack of visible physical cause"]}
+{"id": 507, "atoms": ["branch"], "complexity": 3, "expected_failures": ["lowering-raising inconsistency", "unrealistic stiffness changes"]}
+{"id": 508, "atoms": ["bottle"], "complexity": 3, "expected_failures": ["shaking-leanning mismatch", "pose instability across frames"]}
+{"id": 509, "atoms": ["coin"], "complexity": 3, "expected_failures": ["rolling axis instability", "irregular slowing sequence"]}
+{"id": 510, "atoms": ["chair"], "complexity": 3, "expected_failures": ["unclear forward shift cause", "inconsistent movement progression"]}
+{"id": 511, "atoms": ["book"], "complexity": 3, "expected_failures": ["flip-halt discontinuity", "timing inconsistency in motion"]}
+{"id": 512, "atoms": ["bowl"], "complexity": 3, "expected_failures": ["tipping-straightening mismatch", "frame-to-frame orientation instability"]}
+{"id": 513, "atoms": ["door"], "complexity": 3, "expected_failures": ["movement without visible force", "temporal inconsistency in stopping"]}
+{"id": 514, "atoms": ["curtain"], "complexity": 3, "expected_failures": ["inward-lift inconsistency", "unrealistic oscillation behavior"]}
+{"id": 515, "atoms": ["sign"], "complexity": 3, "expected_failures": ["vibration amplitude inconsistency", "settling dynamics incorrect"]}
+{"id": 516, "atoms": ["rope"], "complexity": 3, "expected_failures": ["tighten-loosen mismatch", "tension behavior unrealistic"]}
+{"id": 517, "atoms": ["car"], "complexity": 3, "expected_failures": ["rolling-sway inconsistency", "unstable path deviation"]}
+{"id": 518, "atoms": ["lid"], "complexity": 3, "expected_failures": ["spin-slow-down mismatch", "irregular rotational decay"]}
+{"id": 519, "atoms": ["lamp"], "complexity": 3, "expected_failures": ["sway-settle inconsistency", "oscillation damping unrealistic"]}
+{"id": 520, "atoms": ["key"], "complexity": 3, "expected_failures": ["twist-stop inconsistency", "missing torque explanation"]}
+{"id": 521, "atoms": ["glass"], "complexity": 3, "expected_failures": ["unrealistic sliding deceleration", "temporal inconsistency in motion change"]}
+{"id": 522, "atoms": ["stone"], "complexity": 3, "expected_failures": ["early stop without clear cause", "irregular rolling behavior"]}
+{"id": 523, "atoms": ["branch"], "complexity": 3, "expected_failures": ["incomplete bending sequence", "stiffness change across frames"]}
+{"id": 524, "atoms": ["cup"], "complexity": 3, "expected_failures": ["tilt stability inconsistency", "supporting physics unclear"]}
+{"id": 525, "atoms": ["plate"], "complexity": 3, "expected_failures": ["rattle amplitude inconsistency", "unrealistic damping over time"]}
+{"id": 526, "atoms": ["ball"], "complexity": 3, "expected_failures": ["bounce height inconsistency", "unnatural post-bounce trajectory"]}
+{"id": 527, "atoms": ["door"], "complexity": 3, "expected_failures": ["shaking without visible force", "temporal jitter in motion"]}
+{"id": 528, "atoms": ["curtain"], "complexity": 3, "expected_failures": ["freeze mid-motion artifact", "unrealistic flow dynamics"]}
+{"id": 529, "atoms": ["rope"], "complexity": 3, "expected_failures": ["swing decay mismatch", "inconsistent tension behavior"]}
+{"id": 530, "atoms": ["bottle"], "complexity": 3, "expected_failures": ["rolling-to-lean transition issues", "pose instability over frames"]}
+{"id": 531, "atoms": ["lid"], "complexity": 3, "expected_failures": ["bounce count inconsistency", "unrealistic settling pattern"]}
+{"id": 532, "atoms": ["box"], "complexity": 3, "expected_failures": ["rocking amplitude mismatch", "skewed final pose instability"]}
+{"id": 533, "atoms": ["leaf"], "complexity": 3, "expected_failures": ["spin-drift inconsistency", "unrealistic air resistance behavior"]}
+{"id": 534, "atoms": ["sign"], "complexity": 3, "expected_failures": ["swing stop too abrupt", "oscillation damping unrealistic"]}
+{"id": 535, "atoms": ["coin"], "complexity": 3, "expected_failures": ["drop-to-roll mismatch", "axis of rotation instability"]}
+{"id": 536, "atoms": ["chair"], "complexity": 3, "expected_failures": ["sliding distance inconsistency", "missing friction-consistent motion"]}
+{"id": 537, "atoms": ["bowl"], "complexity": 3, "expected_failures": ["edge-balance instability", "unrealistic tipping behavior"]}
+{"id": 538, "atoms": ["lamp"], "complexity": 3, "expected_failures": ["lean-return inconsistency", "incorrect gravity response"]}
+{"id": 539, "atoms": ["cube"], "complexity": 3, "expected_failures": ["tilt-to-fall mismatch", "unnatural rotation before settling"]}
+{"id": 540, "atoms": ["bar"], "complexity": 3, "expected_failures": ["bending amount unrealistic", "deformation not temporally smooth"]}
+{"id": 541, "atoms": ["cup"], "complexity": 3, "expected_failures": ["bounce height inconsistency", "unrealistic stopping behavior"]}
+{"id": 542, "atoms": ["spoon"], "complexity": 3, "expected_failures": ["vibration amplitude mismatch", "incorrect damping over time"]}
+{"id": 543, "atoms": ["pen"], "complexity": 3, "expected_failures": ["irregular rolling speed", "path hesitation unrealistic"]}
+{"id": 544, "atoms": ["chair"], "complexity": 3, "expected_failures": ["lean angle inconsistency", "support physics unclear"]}
+{"id": 545, "atoms": ["bowl"], "complexity": 3, "expected_failures": ["shift distance instability", "pause timing unrealistic"]}
+{"id": 546, "atoms": ["ball"], "complexity": 3, "expected_failures": ["wobble-to-settle mismatch", "incorrect inertia modeling"]}
+{"id": 547, "atoms": ["book"], "complexity": 3, "expected_failures": ["tilt origin unclear", "inconsistent angular motion"]}
+{"id": 548, "atoms": ["plate"], "complexity": 3, "expected_failures": ["rotation amount unrealistic", "abrupt stop artifact"]}
+{"id": 549, "atoms": ["lamp"], "complexity": 3, "expected_failures": ["tilt-return inconsistency", "gravity response not coherent"]}
+{"id": 550, "atoms": ["coin"], "complexity": 3, "expected_failures": ["flip height mismatch", "slowing pattern unrealistic"]}
+{"id": 551, "atoms": ["branch"], "complexity": 3, "expected_failures": ["shake-freeze inconsistency", "deformation not temporally smooth"]}
+{"id": 552, "atoms": ["door"], "complexity": 3, "expected_failures": ["partial opening without cause", "halt timing unnatural"]}
+{"id": 553, "atoms": ["curtain"], "complexity": 3, "expected_failures": ["tighten-relax mismatch", "fabric motion unrealistic"]}
+{"id": 554, "atoms": ["rope"], "complexity": 3, "expected_failures": ["twist amount inconsistent", "tension behavior incorrect"]}
+{"id": 555, "atoms": ["sign"], "complexity": 3, "expected_failures": ["bending amplitude unrealistic", "elasticity not consistent over time"]}
+{"id": 556, "atoms": ["bottle"], "complexity": 3, "expected_failures": ["tilt-rocking mismatch", "center-of-mass behavior incorrect"]}
+{"id": 557, "atoms": ["cup"], "complexity": 3, "expected_failures": ["sliding speed inconsistency", "friction modeling unrealistic"]}
+{"id": 558, "atoms": ["lid"], "complexity": 3, "expected_failures": ["rotation-to-stop mismatch", "angular deceleration unrealistic"]}
+{"id": 559, "atoms": ["pin"], "complexity": 3, "expected_failures": ["bounce height instability", "leaning pose physically incorrect"]}
+{"id": 560, "atoms": ["board"], "complexity": 3, "expected_failures": ["bending amount unrealistic", "return motion not smooth"]}
+{"id": 561, "atoms": ["camera", "forward motion", "small building"], "complexity": 2, "expected_failures": ["camera does not move forward enough", "motion feels jerky instead of smooth", "building scale changes unrealistically during approach"]}
+{"id": 562, "atoms": ["camera", "upward motion", "bridge"], "complexity": 2, "expected_failures": ["camera moves horizontally instead of rising", "vertical motion speed is inconsistent", "bridge goes out of frame too quickly"]}
+{"id": 563, "atoms": ["camera", "orbit", "statue"], "complexity": 3, "expected_failures": ["camera path is not circular around the statue", "distance to statue changes too much", "statue drifts or deforms during orbit"]}
+{"id": 564, "atoms": ["camera", "forward motion", "narrow path"], "complexity": 3, "expected_failures": ["camera clips through walls of the path", "forward speed changes abruptly", "path width warps or distorts during motion"]}
+{"id": 565, "atoms": ["camera", "sideways tracking", "animal"], "complexity": 3, "expected_failures": ["camera fails to stay beside the animal", "animal drifts in and out of frame", "tracking speed does not match animal motion"]}
+{"id": 566, "atoms": ["camera", "tilt up", "tall structure"], "complexity": 2, "expected_failures": ["camera pans horizontally instead of tilting", "tilt angle is too small to reveal the full height", "tilt motion is not continuous"]}
+{"id": 567, "atoms": ["camera", "pull back", "person"], "complexity": 2, "expected_failures": ["camera moves forward instead of backward", "person quickly leaves the frame", "background scale changes inconsistently during pull back"]}
+{"id": 568, "atoms": ["camera", "rotation", "indoor room"], "complexity": 3, "expected_failures": ["rotation axis is unstable or wobbling", "room geometry bends or warps during rotation", "rotation speed is uneven across the video"]}
+{"id": 569, "atoms": ["camera", "downward motion", "field"], "complexity": 2, "expected_failures": ["camera does not clearly move downward", "field appears to stretch or compress vertically", "landing point feels abrupt instead of smooth descent"]}
+{"id": 570, "atoms": ["camera", "zoom in", "distant object"], "complexity": 3, "expected_failures": ["camera translates forward instead of zooming", "zoom speed is too sudden or inconsistent", "distant object becomes blurry or deforms during zoom"]}
+{"id": 571, "atoms": ["camera", "drift right", "landscape"], "complexity": 2, "expected_failures": ["camera moves left instead of right", "drift speed changes noticeably mid-shot", "landscape parallax looks unrealistic during drift"]}
+{"id": 572, "atoms": ["camera", "pan left", "skyline"], "complexity": 2, "expected_failures": ["camera tilts instead of panning", "pan direction is reversed", "buildings smear or distort during the pan"]}
+{"id": 573, "atoms": ["camera", "backward motion", "corridor"], "complexity": 3, "expected_failures": ["camera does not clearly move backward", "corridor walls warp or intersect with camera", "depth perception feels inconsistent along the corridor"]}
+{"id": 574, "atoms": ["camera", "orbit", "vehicle"], "complexity": 3, "expected_failures": ["orbit radius changes too much during motion", "vehicle drifts away from the center of frame", "ground under the vehicle warps while orbiting"]}
+{"id": 575, "atoms": ["camera", "diagonal upward motion", "tower"], "complexity": 3, "expected_failures": ["camera moves only vertically or horizontally, not diagonally", "tower alignment shifts unnaturally during motion", "speed along the diagonal path is not consistent"]}
+{"id": 576, "atoms": ["camera", "forward motion", "constant speed"], "complexity": 2, "expected_failures": ["forward speed fluctuates noticeably", "scene scale changes in non-linear ways", "camera path curves instead of staying straight"]}
+{"id": 577, "atoms": ["camera", "tilt down", "crowd"], "complexity": 3, "expected_failures": ["camera pans instead of tilting downward", "crowd appears or disappears abruptly during tilt", "tilt motion stops and starts instead of remaining smooth"]}
+{"id": 578, "atoms": ["camera", "slow upward drift"], "complexity": 2, "expected_failures": ["upward motion is barely visible", "camera drifts sideways unintentionally", "drift speed increases or decreases mid-shot"]}
+{"id": 579, "atoms": ["camera", "rotation", "table"], "complexity": 2, "expected_failures": ["camera fails to keep the table in view while rotating", "rotation axis shifts unpredictably", "objects on the table distort during rotation"]}
+{"id": 580, "atoms": ["camera", "forward pull", "open gate"], "complexity": 3, "expected_failures": ["camera does not clearly move toward the gate", "gate edges warp as the camera approaches", "timing of arrival at the gate feels abrupt or mistimed"]}
+{"id": 581, "atoms": ["camera", "left slide", "doorway"], "complexity": 2, "expected_failures": ["camera drifts vertically instead of sliding", "doorway alignment shifts unnaturally", "motion speed inconsistent across shot"]}
+{"id": 582, "atoms": ["camera", "upward motion", "tree"], "complexity": 2, "expected_failures": ["camera fails to move upward clearly", "tree trunk bends unnaturally during rise", "motion path deviates sideways"]}
+{"id": 583, "atoms": ["camera", "forward drift", "bridge"], "complexity": 2, "expected_failures": ["camera direction wobbles", "bridge geometry warps during drift", "forward speed is uneven"]}
+{"id": 584, "atoms": ["camera", "slow orbit", "fountain"], "complexity": 3, "expected_failures": ["orbit path not circular", "camera distance from fountain changes too much", "water surface deforms during orbit"]}
+{"id": 585, "atoms": ["camera", "tilt up", "ground start"], "complexity": 2, "expected_failures": ["camera pans instead of tilting", "tilt motion lacks smooth acceleration", "background stretches vertically"]}
+{"id": 586, "atoms": ["camera", "pull back", "arch"], "complexity": 2, "expected_failures": ["camera moves forward instead of backward", "arch scale changes inconsistently", "pull back speed fluctuates unexpectedly"]}
+{"id": 587, "atoms": ["camera", "half rotation", "hallway"], "complexity": 3, "expected_failures": ["rotation axis unstable", "hallway walls warp or intersect camera path", "rotation stops abruptly midway"]}
+{"id": 588, "atoms": ["camera", "diagonal motion", "window"], "complexity": 3, "expected_failures": ["camera moves only vertically or horizontally", "window frame distorts during approach", "diagonal speed not maintained evenly"]}
+{"id": 589, "atoms": ["camera", "downward drift", "staircase"], "complexity": 3, "expected_failures": ["camera shifts sideways unintentionally", "stair steps warp under viewpoint change", "descent speed becomes irregular"]}
+{"id": 590, "atoms": ["camera", "zoom out", "tower"], "complexity": 3, "expected_failures": ["camera translates instead of zooming", "tower compresses unnaturally during zoom out", "zoom speed not uniform"]}
+{"id": 591, "atoms": ["camera", "pan right", "plaza"], "complexity": 2, "expected_failures": ["camera tilts instead of panning", "pan direction reversed", "buildings smear or distort during motion"]}
+{"id": 592, "atoms": ["camera", "forward slide", "bridge underside"], "complexity": 3, "expected_failures": ["camera clips into bridge structure", "perspective under the bridge warps", "forward slide speed changes suddenly"]}
+{"id": 593, "atoms": ["camera", "orbit", "seated figure"], "complexity": 3, "expected_failures": ["figure drifts off-center", "orbit radius changes unintentionally", "background distorts during orbit"]}
+{"id": 594, "atoms": ["camera", "rotation", "table"], "complexity": 2, "expected_failures": ["rotation axis shifts", "table edges warp during rotation", "objects on table deform or jitter"]}
+{"id": 595, "atoms": ["camera", "left drift", "empty room"], "complexity": 2, "expected_failures": ["camera moves diagonally instead of horizontally", "room geometry bends with motion", "drift speed uneven"]}
+{"id": 596, "atoms": ["camera", "forward pull", "garden path"], "complexity": 3, "expected_failures": ["camera path curves unintentionally", "ground texture stretches during approach", "speed inconsistent across path"]}
+{"id": 597, "atoms": ["camera", "rise", "rooftop level"], "complexity": 2, "expected_failures": ["camera fails to gain enough altitude", "environment warps during rise", "camera drifts horizontally unexpectedly"]}
+{"id": 598, "atoms": ["camera", "tilt down", "balcony"], "complexity": 3, "expected_failures": ["camera pans instead of tilting", "foreground balcony rail bends unnaturally", "tilt motion pauses awkwardly"]}
+{"id": 599, "atoms": ["camera", "backward slide", "fence"], "complexity": 2, "expected_failures": ["camera moves forward instead of backward", "fence alignment shifts", "backward motion speed not stable"]}
+{"id": 600, "atoms": ["camera", "orbit", "small monument"], "complexity": 3, "expected_failures": ["orbit becomes elliptical unintentionally", "monument drifts off center", "ground surface deforms during rotation"]}
+{"id": 601, "atoms": ["camera", "forward motion", "bridge entrance"], "complexity": 2, "expected_failures": ["camera moves diagonally instead of straight", "bridge entrance scale shifts unexpectedly", "forward speed inconsistent"]}
+{"id": 602, "atoms": ["camera", "right slide", "brick wall"], "complexity": 2, "expected_failures": ["camera drifts upward or downward unintentionally", "wall texture warps during slide", "motion speed fluctuates"]}
+{"id": 603, "atoms": ["camera", "tilt up", "tall tree"], "complexity": 2, "expected_failures": ["camera pans instead of tilting", "tree trunk bends unnaturally", "tilt motion lacks smoothness"]}
+{"id": 604, "atoms": ["camera", "pull back", "sitting person"], "complexity": 2, "expected_failures": ["camera moves forward instead of backward", "person drifts out of center frame", "background scale behaves inconsistently"]}
+{"id": 605, "atoms": ["camera", "forward drift", "courtyard"], "complexity": 2, "expected_failures": ["camera path wobbles", "ground plane distorts during drift", "forward speed is uneven"]}
+{"id": 606, "atoms": ["camera", "orbit", "statue base"], "complexity": 3, "expected_failures": ["orbit radius changes unintentionally", "statue base warps during orbit", "rotation axis unstable"]}
+{"id": 607, "atoms": ["camera", "pan left", "river bank"], "complexity": 2, "expected_failures": ["camera tilts instead of panning", "river surface distorts during motion", "pan direction reverses mistakenly"]}
+{"id": 608, "atoms": ["camera", "diagonal downward slide", "gate"], "complexity": 3, "expected_failures": ["motion becomes only vertical or horizontal instead of diagonal", "gate alignment shifts", "slide speed inconsistent"]}
+{"id": 609, "atoms": ["camera", "rise", "street corner"], "complexity": 2, "expected_failures": ["camera drifts laterally unintentionally", "buildings warp during rise", "vertical motion unclear or too subtle"]}
+{"id": 610, "atoms": ["camera", "rotation", "fountain"], "complexity": 2, "expected_failures": ["rotation axis wobbling", "fountain edges deform during rotation", "rotation speed irregular"]}
+{"id": 611, "atoms": ["camera", "backward motion", "garden fence"], "complexity": 2, "expected_failures": ["camera moves forward instead of backward", "fence alignment shifts unnaturally", "backward speed not consistent"]}
+{"id": 612, "atoms": ["camera", "zoom in", "balcony railing"], "complexity": 3, "expected_failures": ["camera translates instead of zooming", "railing texture distorts during zoom", "zoom speed too abrupt or uneven"]}
+{"id": 613, "atoms": ["camera", "slow drift", "parking lot"], "complexity": 2, "expected_failures": ["camera veers off straight path", "ground markings warp", "drift speed changes unexpectedly"]}
+{"id": 614, "atoms": ["camera", "tilt down", "staircase"], "complexity": 3, "expected_failures": ["camera pans instead of tilting", "stairs warp during tilt", "downward motion stops and starts unexpectedly"]}
+{"id": 615, "atoms": ["camera", "forward slide", "archway"], "complexity": 3, "expected_failures": ["camera drifts sideways unintentionally", "archway geometry bends", "forward slide speed fluctuates"]}
+{"id": 616, "atoms": ["camera", "orbit", "person on platform"], "complexity": 3, "expected_failures": ["person drifts off center during orbit", "orbit radius unstable", "platform surface warps during rotation"]}
+{"id": 617, "atoms": ["camera", "pan right", "row of trees"], "complexity": 2, "expected_failures": ["camera tilts instead of panning", "trees smear or bend unnaturally", "pan speed becomes uneven"]}
+{"id": 618, "atoms": ["camera", "upward motion", "glass building"], "complexity": 2, "expected_failures": ["camera drifts sideways unintentionally", "reflections warp on glass surface", "rise speed inconsistent"]}
+{"id": 619, "atoms": ["camera", "backward drift", "bridge"], "complexity": 2, "expected_failures": ["camera moves forward instead of backward", "bridge surface stretches unnaturally", "drift speed fluctuates"]}
+{"id": 620, "atoms": ["camera", "rotation", "small square"], "complexity": 3, "expected_failures": ["rotation axis shifts incorrectly", "ground plane warps during rotation", "rotation speed is uneven"]}
+{"id": 621, "atoms": ["camera", "forward slide", "doorway"], "complexity": 2, "expected_failures": ["camera path curves instead of straight", "doorway alignment shifts unnaturally", "slide speed becomes uneven"]}
+{"id": 622, "atoms": ["camera", "upward motion", "courtyard"], "complexity": 2, "expected_failures": ["camera does not clearly rise", "courtyard walls warp during ascent", "vertical speed fluctuates unexpectedly"]}
+{"id": 623, "atoms": ["camera", "left drift", "balcony edge"], "complexity": 2, "expected_failures": ["camera drifts diagonally instead of horizontally", "balcony railing bends unnaturally", "drift speed not stable"]}
+{"id": 624, "atoms": ["camera", "slow rotation", "garden statue"], "complexity": 3, "expected_failures": ["rotation axis unstable", "statue shifts off center", "background distorts during rotation"]}
+{"id": 625, "atoms": ["camera", "zoom out", "window frame"], "complexity": 3, "expected_failures": ["camera translates instead of zooming", "window frame stretches during zoom out", "zoom speed too abrupt or irregular"]}
+{"id": 626, "atoms": ["camera", "pull back", "narrow hallway"], "complexity": 3, "expected_failures": ["camera clips into hallway walls", "backward motion not clearly visible", "hallway perspective warps during pull back"]}
+{"id": 627, "atoms": ["camera", "orbit", "stone pillar"], "complexity": 3, "expected_failures": ["orbit radius changes unintentionally", "pillar drifts away from center", "ground surface deforms while orbiting"]}
+{"id": 628, "atoms": ["camera", "diagonal slide", "plaza"], "complexity": 3, "expected_failures": ["motion becomes mostly horizontal or vertical", "plaza tiles warp under motion", "diagonal speed inconsistent across shot"]}
+{"id": 629, "atoms": ["camera", "forward motion", "arch"], "complexity": 2, "expected_failures": ["camera path wobbles near the arch", "arch shape bends unnaturally", "forward motion speed fluctuates"]}
+{"id": 630, "atoms": ["camera", "tilt up", "rooftop"], "complexity": 2, "expected_failures": ["camera pans instead of tilting", "rooftop line warps during tilt", "tilt motion stops and starts instead of smooth"]}
+{"id": 631, "atoms": ["camera", "pan right", "market street"], "complexity": 2, "expected_failures": ["camera tilts instead of panning", "stalls and buildings smear or distort", "pan direction reverses briefly"]}
+{"id": 632, "atoms": ["camera", "upward drift", "staircase"], "complexity": 3, "expected_failures": ["camera drifts sideways unintentionally", "stairs warp as viewpoint changes", "drift speed changes mid-shot"]}
+{"id": 633, "atoms": ["camera", "backward slide", "wooden deck"], "complexity": 2, "expected_failures": ["camera moves forward instead of backward", "deck planks distort during slide", "backward speed uneven"]}
+{"id": 634, "atoms": ["camera", "rotation", "fountain base"], "complexity": 3, "expected_failures": ["rotation axis not fixed", "fountain base shape deforms", "rotation speed irregular across video"]}
+{"id": 635, "atoms": ["camera", "downward motion", "bridge floor"], "complexity": 3, "expected_failures": ["camera descent barely visible", "bridge floor stretches or compresses vertically", "downward speed inconsistent"]}
+{"id": 636, "atoms": ["camera", "zoom in", "metal railing"], "complexity": 3, "expected_failures": ["camera translates forward instead of zooming", "railing texture warps during zoom", "zoom acceleration too sudden"]}
+{"id": 637, "atoms": ["camera", "left drift", "cliff edge"], "complexity": 3, "expected_failures": ["camera height changes unintentionally", "cliff edge geometry bends", "drift speed fluctuates noticeably"]}
+{"id": 638, "atoms": ["camera", "forward slide", "forest path"], "complexity": 3, "expected_failures": ["camera path curves unexpectedly", "trees and path warp with motion", "forward speed not constant"]}
+{"id": 639, "atoms": ["camera", "slow rise", "village roofline"], "complexity": 3, "expected_failures": ["camera drifts laterally during rise", "rooflines wobble or deform", "rise speed uneven across frames"]}
+{"id": 640, "atoms": ["camera", "tilt down", "courtyard"], "complexity": 3, "expected_failures": ["camera pans instead of tilting", "courtyard walls and ground distort", "tilt motion pauses or stutters"]}
+{"id": 641, "atoms": ["hand", "pick up", "cup"], "complexity": 1, "expected_failures": ["hand clips through cup", "cup does not lift with hand", "grasp position misaligned"]}
+{"id": 642, "atoms": ["person", "push", "box"], "complexity": 2, "expected_failures": ["box does not move when pushed", "hand penetrates box surface", "box slides too quickly or not at all"]}
+{"id": 643, "atoms": ["child", "hold", "ball"], "complexity": 1, "expected_failures": ["ball floats instead of being held", "hand grip intersects with ball", "ball slips through hand unnaturally"]}
+{"id": 644, "atoms": ["hand", "place", "book"], "complexity": 2, "expected_failures": ["book does not contact table properly", "hand releases book too early or too late", "book intersects table surface"]}
+{"id": 645, "atoms": ["person", "turn", "door handle"], "complexity": 3, "expected_failures": ["hand fails to grip handle", "handle does not rotate with hand motion", "handle rotates without proper contact"]}
+{"id": 646, "atoms": ["hand", "rotate", "bottle"], "complexity": 3, "expected_failures": ["bottle remains static while hand rotates", "hand clips into bottle", "rotation motion stutters or reverses unnaturally"]}
+{"id": 647, "atoms": ["dog", "bite", "stick"], "complexity": 2, "expected_failures": ["stick does not stay aligned with dog's mouth", "stick passes through teeth", "dog jaw motion not synchronized with holding"]}
+{"id": 648, "atoms": ["robot arm", "lift", "cube"], "complexity": 2, "expected_failures": ["cube does not attach to gripper", "cube drifts or rotates incorrectly during lift", "gripper clips into cube surface"]}
+{"id": 649, "atoms": ["person", "pull", "chair"], "complexity": 2, "expected_failures": ["chair does not follow pulling motion", "chair legs clip into floor", "hands misaligned with chair back or seat"]}
+{"id": 650, "atoms": ["hand", "slide", "phone"], "complexity": 2, "expected_failures": ["phone does not move with hand", "sliding path becomes jittery", "phone intersects desk surface"]}
+{"id": 651, "atoms": ["person", "open", "book"], "complexity": 3, "expected_failures": ["pages deform unnaturally while opening", "book cover bends incorrectly", "hand contact does not match page movement"]}
+{"id": 652, "atoms": ["hand", "stack", "box"], "complexity": 2, "expected_failures": ["upper box floats instead of stacking", "boxes intersect each other", "hand releases box at incorrect height"]}
+{"id": 653, "atoms": ["person", "lift", "backpack"], "complexity": 2, "expected_failures": ["strap deforms unrealistically", "backpack does not follow lifting motion", "hand position slips off strap"]}
+{"id": 654, "atoms": ["hand", "squeeze", "rubber ball"], "complexity": 3, "expected_failures": ["ball does not deform when squeezed", "ball collapses too much", "fingers intersect ball surface"]}
+{"id": 655, "atoms": ["person", "close", "laptop"], "complexity": 2, "expected_failures": ["laptop lid passes through base", "hand motion not synchronized with lid", "laptop closes too fast or not fully"]}
+{"id": 656, "atoms": ["hand", "push", "door"], "complexity": 2, "expected_failures": ["door fails to respond to push", "hand clips into door surface", "door motion starts too late or too early"]}
+{"id": 657, "atoms": ["person", "pick up", "key"], "complexity": 1, "expected_failures": ["key remains on table while fingers move", "key clips into fingertips", "pickup motion misaligned with key position"]}
+{"id": 658, "atoms": ["hand", "rotate", "toy car"], "complexity": 3, "expected_failures": ["car does not rotate with hand", "hand intersects car body", "rotation speed unnatural or inconsistent"]}
+{"id": 659, "atoms": ["person", "place", "cup"], "complexity": 2, "expected_failures": ["cup floats above saucer", "cup intersects saucer surface", "placement timing mismatched with hand release"]}
+{"id": 660, "atoms": ["hand", "slide", "card"], "complexity": 2, "expected_failures": ["card does not enter slot", "card bends or warps unnaturally", "hand-card alignment incorrect during slide"]}
+{"id": 661, "atoms": ["person", "lift", "box"], "complexity": 2, "expected_failures": ["box does not lift with hands", "hands clip into box surface", "box tilts or deforms unnaturally during lift"]}
+{"id": 662, "atoms": ["hand", "push", "cup"], "complexity": 1, "expected_failures": ["cup does not move when pushed", "cup slides too far or too little", "finger alignment incorrect while pushing"]}
+{"id": 663, "atoms": ["person", "pull", "drawer"], "complexity": 2, "expected_failures": ["drawer does not open smoothly", "hand intersects drawer front", "drawer jumps open instead of sliding"]}
+{"id": 664, "atoms": ["hand", "place", "spoon"], "complexity": 2, "expected_failures": ["spoon does not align with bowl", "hand releases spoon too early", "spoon clips through bowl surface"]}
+{"id": 665, "atoms": ["person", "pick up", "notebook"], "complexity": 1, "expected_failures": ["notebook remains on table", "hand grips wrong part of notebook", "notebook bends unnaturally"]}
+{"id": 666, "atoms": ["hand", "turn", "knob"], "complexity": 3, "expected_failures": ["knob does not rotate with fingers", "fingers clip through knob edges", "rotation stutters or moves in wrong direction"]}
+{"id": 667, "atoms": ["person", "shift", "chair"], "complexity": 2, "expected_failures": ["chair legs clip into the floor", "chair moves too abruptly", "hand placement unrealistic while shifting"]}
+{"id": 668, "atoms": ["hand", "lift", "glasses"], "complexity": 2, "expected_failures": ["glasses deform when lifted", "hand does not grip temples correctly", "glasses lag or drift behind hand motion"]}
+{"id": 669, "atoms": ["person", "hold", "bottle"], "complexity": 1, "expected_failures": ["bottle floats instead of being held", "hand clips through bottle neck", "bottle orientation unstable while held"]}
+{"id": 670, "atoms": ["hand", "press", "button"], "complexity": 2, "expected_failures": ["button does not move when pressed", "hand stops before reaching surface", "button depress animation unrealistic"]}
+{"id": 671, "atoms": ["person", "lower", "book"], "complexity": 2, "expected_failures": ["book does not enter shelf correctly", "book clips into shelf walls", "hand and book motion out of sync"]}
+{"id": 672, "atoms": ["hand", "pick up", "coin"], "complexity": 1, "expected_failures": ["fingers fail to grasp thin object", "coin slides through fingertips", "coin remains static despite motion"]}
+{"id": 673, "atoms": ["person", "push down", "suitcase handle"], "complexity": 2, "expected_failures": ["handle collapses without following correct path", "hand misaligned with grip area", "handle movement not synchronized with push force"]}
+{"id": 674, "atoms": ["hand", "slide", "drawer"], "complexity": 2, "expected_failures": ["drawer does not close fully", "drawer moves without hand contact", "drawer front deforms during motion"]}
+{"id": 675, "atoms": ["person", "twist", "jar lid"], "complexity": 3, "expected_failures": ["lid rotates without proper grip", "hand slips through lid surface", "twisting motion stutters or reverses"]}
+{"id": 676, "atoms": ["hand", "flip", "light switch"], "complexity": 2, "expected_failures": ["switch does not flip fully", "hand misses switch edge", "switch moves before contact is made"]}
+{"id": 677, "atoms": ["person", "lift", "pillow"], "complexity": 2, "expected_failures": ["pillow shape does not deform naturally", "hand clips through pillow surface", "pillow does not rise with lift motion"]}
+{"id": 678, "atoms": ["hand", "move", "chess piece"], "complexity": 2, "expected_failures": ["piece does not follow hand", "piece slides too far", "hand intersects piece base while moving"]}
+{"id": 679, "atoms": ["person", "open", "box lid"], "complexity": 2, "expected_failures": ["lid rotates incorrectly", "hand does not stay in contact with lid", "lid clips through box edge"]}
+{"id": 680, "atoms": ["hand", "rotate", "key"], "complexity": 3, "expected_failures": ["key does not turn in lock", "hand clips into key head", "rotation angle mismatched with finger movement"]}
+{"id": 681, "atoms": ["person", "lift", "plant pot"], "complexity": 2, "expected_failures": ["pot does not rise with hands", "hands intersect pot surface", "pot tilts or deforms unrealistically during lift"]}
+{"id": 682, "atoms": ["hand", "push", "notebook"], "complexity": 1, "expected_failures": ["notebook remains static when pushed", "notebook slides too far or too little", "hand position misaligned with notebook edge"]}
+{"id": 683, "atoms": ["person", "pull", "zipper"], "complexity": 3, "expected_failures": ["zipper pull does not follow hand motion", "zipper teeth deform unnaturally", "hand clips into zipper tab while pulling"]}
+{"id": 684, "atoms": ["hand", "place", "pen"], "complexity": 2, "expected_failures": ["pen floats instead of touching table", "pen clips into table surface", "hand releases pen at incorrect timing"]}
+{"id": 685, "atoms": ["person", "pick up", "towel"], "complexity": 2, "expected_failures": ["towel does not respond to lifting motion", "fabric deforms unrealistically", "hand intersects with towel folds"]}
+{"id": 686, "atoms": ["hand", "turn", "dial"], "complexity": 3, "expected_failures": ["dial does not rotate with finger motion", "hand slips through dial edge", "rotation movement stutters or reverses"]}
+{"id": 687, "atoms": ["person", "lower", "cup"], "complexity": 2, "expected_failures": ["cup does not settle on table", "cup clips through table surface", "hand and cup motion become unsynchronized"]}
+{"id": 688, "atoms": ["hand", "grip", "key"], "complexity": 1, "expected_failures": ["key floats instead of being held", "fingers intersect key head", "key rotates unexpectedly while held"]}
+{"id": 689, "atoms": ["person", "slide", "box"], "complexity": 2, "expected_failures": ["box movement too fast or too slow", "box clips into ground plane", "hand contact incorrectly positioned on box surface"]}
+{"id": 690, "atoms": ["hand", "open", "container lid"], "complexity": 2, "expected_failures": ["lid does not follow hand rotation", "hand clips through lid edges", "lid motion stops prematurely"]}
+{"id": 691, "atoms": ["person", "adjust", "chair"], "complexity": 2, "expected_failures": ["chair fails to move when pushed", "chair legs intersect floor", "hand placement unrealistic while adjusting"]}
+{"id": 692, "atoms": ["hand", "lift", "paper"], "complexity": 1, "expected_failures": ["paper remains flat on surface", "paper bends or warps unnaturally", "hand grip misaligned with paper edge"]}
+{"id": 693, "atoms": ["person", "place", "book"], "complexity": 2, "expected_failures": ["book does not rest properly on shelf", "book intersects shelf wall", "hand-book timing mismatch during placement"]}
+{"id": 694, "atoms": ["hand", "press", "calculator button"], "complexity": 2, "expected_failures": ["button does not depress visually", "finger misses button alignment", "button activates before contact"]}
+{"id": 695, "atoms": ["person", "twist", "screwdriver"], "complexity": 3, "expected_failures": ["rotation not synchronized with hand motion", "tool shaft warps during twist", "hand intersects screwdriver handle"]}
+{"id": 696, "atoms": ["hand", "move", "puzzle piece"], "complexity": 2, "expected_failures": ["piece does not follow hand motion", "piece floats or clips through table", "move path becomes jittery"]}
+{"id": 697, "atoms": ["person", "pick up", "water bottle"], "complexity": 1, "expected_failures": ["bottle remains static on surface", "hand grip intersects bottle shape", "bottle tilts or bends unnaturally"]}
+{"id": 698, "atoms": ["hand", "slide", "coin"], "complexity": 1, "expected_failures": ["coin does not slide with finger", "coin passes through surface edge", "hand alignment incorrect during slide"]}
+{"id": 699, "atoms": ["person", "close", "book"], "complexity": 2, "expected_failures": ["book cover intersects pages", "closing motion not synchronized", "hand loses contact during closing"]}
+{"id": 700, "atoms": ["hand", "pull", "drawer handle"], "complexity": 2, "expected_failures": ["drawer does not move when pulled", "handle deforms during interaction", "hand clips into handle surface"]}
+{"id": 701, "atoms": ["person", "lift", "kettle"], "complexity": 2, "expected_failures": ["kettle does not rise with hand", "handle clips into fingers", "kettle tilts or deforms unnaturally while lifting"]}
+{"id": 702, "atoms": ["hand", "slide", "book"], "complexity": 1, "expected_failures": ["book does not move when pushed", "book slides too far or too little", "hand misaligned with book edge during slide"]}
+{"id": 703, "atoms": ["person", "pick up", "cup"], "complexity": 1, "expected_failures": ["cup remains on surface", "fingers clip through cup rim", "cup orientation unstable while being lifted"]}
+{"id": 704, "atoms": ["hand", "rotate", "lid"], "complexity": 3, "expected_failures": ["lid rotation not synced with hand", "hand intersects lid edges", "rotation stutters or stops unnaturally"]}
+{"id": 705, "atoms": ["person", "push", "chair"], "complexity": 2, "expected_failures": ["chair does not move when pushed", "chair legs clip into ground", "hand placement incorrect while pushing"]}
+{"id": 706, "atoms": ["hand", "place", "key"], "complexity": 2, "expected_failures": ["key floats above table surface", "key clips through table on placement", "hand releases key prematurely"]}
+{"id": 707, "atoms": ["person", "pull", "lever"], "complexity": 3, "expected_failures": ["lever does not follow hand motion", "lever deforms unnaturally", "hand grip slips through lever handle"]}
+{"id": 708, "atoms": ["hand", "lift", "stapler"], "complexity": 1, "expected_failures": ["stapler does not rise with hand", "hand intersects stapler surface", "stapler tilts unexpectedly during lift"]}
+{"id": 709, "atoms": ["person", "turn", "page"], "complexity": 3, "expected_failures": ["page bends or tears unnaturally", "page motion unsynchronized with fingers", "hand clips through thin page surface"]}
+{"id": 710, "atoms": ["hand", "grip", "bottle cap"], "complexity": 2, "expected_failures": ["cap does not respond when gripped", "fingers clip through cap edge", "cap rotates without correct contact"]}
+{"id": 711, "atoms": ["person", "lower", "plate"], "complexity": 2, "expected_failures": ["plate intersects surface when lowered", "hand-motion timing mismatched", "plate wobbles or deforms during placement"]}
+{"id": 712, "atoms": ["hand", "pick up", "marker"], "complexity": 1, "expected_failures": ["marker does not follow hand", "fingers misaligned with marker body", "marker rotates incorrectly while lifted"]}
+{"id": 713, "atoms": ["person", "slide", "drawer"], "complexity": 2, "expected_failures": ["drawer opens without hand contact", "drawer stutters or stops halfway", "hand intersects drawer handle"]}
+{"id": 714, "atoms": ["hand", "push", "toy car"], "complexity": 2, "expected_failures": ["toy car does not move with push", "car wheels deform unnaturally", "hand clips through toy car surface"]}
+{"id": 715, "atoms": ["person", "lift", "box"], "complexity": 2, "expected_failures": ["box rises unevenly", "hands clip into box sides", "box lags behind lifting motion"]}
+{"id": 716, "atoms": ["hand", "place", "coin"], "complexity": 1, "expected_failures": ["coin hovers instead of resting", "coin clips through surface", "finger alignment inaccurate during release"]}
+{"id": 717, "atoms": ["person", "rotate", "doorknob"], "complexity": 3, "expected_failures": ["knob does not rotate with hand", "hand intersects knob surface", "rotation angle inconsistent across frames"]}
+{"id": 718, "atoms": ["hand", "pull", "zipper tab"], "complexity": 3, "expected_failures": ["tab movement unsynchronized with hand", "zipper teeth distort unnaturally", "hand clips into zipper pull"]}
+{"id": 719, "atoms": ["person", "pick up", "scissors"], "complexity": 2, "expected_failures": ["scissors remain static on surface", "hand grip misaligned with handles", "scissors rotate incorrectly when lifted"]}
+{"id": 720, "atoms": ["hand", "slide", "notebook"], "complexity": 1, "expected_failures": ["notebook movement too subtle", "hand intersects notebook edge", "notebook drifts unevenly during slide"]}
+{"id": 721, "atoms": ["fade", "forest", "city"], "complexity": 2, "expected_failures": ["fade not smooth", "forest and city overlap too long", "new scene appears before fade completes"]}
+{"id": 722, "atoms": ["cut", "room", "field"], "complexity": 1, "expected_failures": ["cut frame blends accidentally", "timing inconsistent", "brief ghost frame between scenes"]}
+{"id": 723, "atoms": ["dissolve", "mountain", "beach"], "complexity": 2, "expected_failures": ["dissolve appears abrupt", "scenes merge causing artifacts", "dissolve duration unstable"]}
+{"id": 724, "atoms": ["crossfade", "library", "hallway"], "complexity": 2, "expected_failures": ["crossfade not even across frames", "scenes ghost heavily", "brightness changes unexpectedly"]}
+{"id": 725, "atoms": ["wipe left", "desert", "snowfield"], "complexity": 3, "expected_failures": ["wipe edge distorted", "wipe direction incorrect", "transition leaves partial artifacts at boundary"]}
+{"id": 726, "atoms": ["fade to black", "room A", "room B"], "complexity": 2, "expected_failures": ["black screen too long", "second scene appears early", "fade curve too abrupt"]}
+{"id": 727, "atoms": ["cut", "kitchen", "garden"], "complexity": 1, "expected_failures": ["hard cut smeared by motion blur", "one frame of overlap appears", "cut timing inconsistent"]}
+{"id": 728, "atoms": ["dissolve", "river", "street"], "complexity": 2, "expected_failures": ["dissolve freezes mid-transition", "river textures blend incorrectly with street", "transition speed varies unexpectedly"]}
+{"id": 729, "atoms": ["wipe down", "office", "classroom"], "complexity": 3, "expected_failures": ["wipe edge flickers", "wipe direction reversed", "scenes overlap near edge"]}
+{"id": 730, "atoms": ["fade", "bridge", "forest"], "complexity": 2, "expected_failures": ["fade too fast", "forest visible too early", "bridge vanishes before fade properly begins"]}
+{"id": 731, "atoms": ["cut", "corridor", "rooftop"], "complexity": 1, "expected_failures": ["cut shows a blended frame", "rooftop appears with unintended blur", "timing of cut feels mismatched"]}
+{"id": 732, "atoms": ["blend", "beach", "mountain"], "complexity": 2, "expected_failures": ["blend produces double horizon", "blend not gradual", "two scenes remain visible too long together"]}
+{"id": 733, "atoms": ["fade out", "street", "field"], "complexity": 2, "expected_failures": ["fade-out incomplete", "field appears too early", "exposure jumps between scenes"]}
+{"id": 734, "atoms": ["wipe right", "studio", "plaza"], "complexity": 3, "expected_failures": ["wipe boundary not clean", "direction reversed", "studio elements smear into plaza"]}
+{"id": 735, "atoms": ["dissolve", "forest", "cave"], "complexity": 2, "expected_failures": ["forest details ghost into cave", "transition ends abruptly", "light levels mismatch causing artifacts"]}
+{"id": 736, "atoms": ["crossfade", "market", "platform"], "complexity": 2, "expected_failures": ["motion ghosting too strong", "crossfade speed uneven", "two scenes overlap excessively"]}
+{"id": 737, "atoms": ["fade", "beach", "alley"], "complexity": 2, "expected_failures": ["fade loses contrast mid-transition", "alley appears too early", "fade duration not consistent"]}
+{"id": 738, "atoms": ["cut", "farmland", "coast"], "complexity": 1, "expected_failures": ["stray frame between scenes", "cut appears as partial dissolve", "coast frame misaligned at cut point"]}
+{"id": 739, "atoms": ["wipe up", "bedroom", "balcony"], "complexity": 3, "expected_failures": ["wipe boundary flickers", "direction reversed", "bedroom partly remains at top edge"]}
+{"id": 740, "atoms": ["dissolve", "trail", "desert"], "complexity": 2, "expected_failures": ["dissolve shows double ground plane", "transition speed fluctuates", "ghosting persists too long"]}
+{"id": 741, "atoms": ["fade", "forest", "cliff"], "complexity": 2, "expected_failures": ["fade not smooth between scenes", "forest and cliff overlap too long", "cliff appears fully before fade finishes"]}
+{"id": 742, "atoms": ["cut", "alley", "plaza"], "complexity": 1, "expected_failures": ["one blended frame at cut point", "cut timing feels off", "alley and plaza briefly appear together"]}
+{"id": 743, "atoms": ["dissolve", "hill", "meadow"], "complexity": 2, "expected_failures": ["dissolve too abrupt", "hill and meadow textures create artifacts", "transition speed changes mid-dissolve"]}
+{"id": 744, "atoms": ["wipe left", "office", "hallway"], "complexity": 3, "expected_failures": ["wipe edge not clean", "direction appears right instead of left", "office and hallway smear near boundary"]}
+{"id": 745, "atoms": ["crossfade", "room", "yard"], "complexity": 2, "expected_failures": ["crossfade uneven across frames", "two scenes ghost heavily", "brightness jumps during crossfade"]}
+{"id": 746, "atoms": ["fade out", "station", "beach"], "complexity": 2, "expected_failures": ["fade-out stops before fully dark", "beach appears too early", "exposure shifts suddenly at transition"]}
+{"id": 747, "atoms": ["dissolve", "stream", "road"], "complexity": 2, "expected_failures": ["stream and road blend into noisy pattern", "dissolve freezes mid-way", "end of dissolve feels cut off"]}
+{"id": 748, "atoms": ["wipe down", "rooftop", "street"], "complexity": 3, "expected_failures": ["wipe boundary flickers", "direction appears upward instead of downward", "rooftop remains visible after street appears"]}
+{"id": 749, "atoms": ["fade", "road", "lake"], "complexity": 2, "expected_failures": ["fade too fast to see clearly", "lake visible before road fades enough", "fade curve feels harsh at start or end"]}
+{"id": 750, "atoms": ["cut", "classroom", "cafeteria"], "complexity": 1, "expected_failures": ["extra intermediate frame appears", "cut frame partially blended", "cafeteria frame misaligned at cut"]}
+{"id": 751, "atoms": ["dissolve", "bridge", "studio"], "complexity": 2, "expected_failures": ["bridge and studio shapes fuse confusingly", "dissolve duration inconsistent", "transition ends with partial mix of scenes"]}
+{"id": 752, "atoms": ["fade to white", "field A", "field B"], "complexity": 2, "expected_failures": ["white screen too long", "second field appears before full white", "fade in and fade out not balanced"]}
+{"id": 753, "atoms": ["wipe right", "warehouse", "shop"], "complexity": 3, "expected_failures": ["wipe edge jagged or broken", "direction appears left instead of right", "warehouse elements remain over shop scene"]}
+{"id": 754, "atoms": ["crossfade", "corridor", "hall"], "complexity": 2, "expected_failures": ["strong ghosting in overlapping region", "crossfade speed fluctuates", "corridor remains visible too long in hall scene"]}
+{"id": 755, "atoms": ["dissolve", "courtyard", "valley"], "complexity": 2, "expected_failures": ["buildings and valley slopes blend unnaturally", "dissolve stops early", "exposure mismatch during transition"]}
+{"id": 756, "atoms": ["fade", "library", "bridge"], "complexity": 2, "expected_failures": ["fade does not reach full strength", "bridge appears abruptly", "library vanishes before fade is evident"]}
+{"id": 757, "atoms": ["cut", "parking lot", "coast"], "complexity": 1, "expected_failures": ["cut looks like a partial dissolve", "one corrupted frame at boundary", "coast frame inherits blur from previous scene"]}
+{"id": 758, "atoms": ["wipe up", "room", "field"], "complexity": 3, "expected_failures": ["wipe edge not straight", "direction appears down instead of up", "room remains at bottom after field appears"]}
+{"id": 759, "atoms": ["crossfade", "market", "ridge"], "complexity": 2, "expected_failures": ["details from market and ridge overlap too long", "crossfade duration uneven", "transition ends with residual ghosting"]}
+{"id": 760, "atoms": ["dissolve", "tunnel", "courtyard"], "complexity": 2, "expected_failures": ["tunnel darkness blends poorly with courtyard", "dissolve timing inconsistent", "both scenes visible together for too many frames"]}
+{"id": 761, "atoms": ["fade", "forest", "village"], "complexity": 2, "expected_failures": ["fade not smooth", "village appears too early", "forest remains visible too long"]}
+{"id": 762, "atoms": ["cut", "hallway", "balcony"], "complexity": 1, "expected_failures": ["one blended frame at cut", "cut timing inconsistent", "hallway and balcony overlap briefly"]}
+{"id": 763, "atoms": ["dissolve", "river", "mountain"], "complexity": 2, "expected_failures": ["scenes merge into artifacts", "dissolve freezes mid-transition", "mountain appears before river fades"]}
+{"id": 764, "atoms": ["wipe left", "street", "park"], "complexity": 3, "expected_failures": ["wipe edge distorted", "direction reversed", "street partially remains after wipe"]}
+{"id": 765, "atoms": ["crossfade", "cave", "field"], "complexity": 2, "expected_failures": ["crossfade uneven", "ghosting too strong", "brightness shifts suddenly"]}
+{"id": 766, "atoms": ["fade out", "plaza", "coast"], "complexity": 2, "expected_failures": ["fade-out incomplete", "coast appears early", "exposure inconsistent during transition"]}
+{"id": 767, "atoms": ["dissolve", "forest", "desert"], "complexity": 2, "expected_failures": ["forest and desert textures blend poorly", "dissolve too abrupt", "two scenes visible simultaneously too long"]}
+{"id": 768, "atoms": ["wipe down", "attic", "kitchen"], "complexity": 3, "expected_failures": ["wipe direction incorrect", "wipe edge flickers", "attic remains at top edge after transition"]}
+{"id": 769, "atoms": ["fade", "bridge", "valley"], "complexity": 2, "expected_failures": ["fade duration inconsistent", "valley visible before fade completes", "bridge disappears too quickly"]}
+{"id": 770, "atoms": ["cut", "rooftop", "courtyard"], "complexity": 1, "expected_failures": ["cut contains a ghost frame", "transition feels delayed", "courtyard frame misaligned at cut point"]}
+{"id": 771, "atoms": ["dissolve", "road", "lake"], "complexity": 2, "expected_failures": ["road and lake distort during blend", "dissolve stops early", "transition speed uneven across frames"]}
+{"id": 772, "atoms": ["fade to white", "room A", "room B"], "complexity": 2, "expected_failures": ["white screen lasts too long", "new scene appears before full white", "fade curves look abrupt"]}
+{"id": 773, "atoms": ["wipe right", "tunnel", "plaza"], "complexity": 3, "expected_failures": ["wipe edge not clean", "direction reversed", "tunnel remains visible during plaza scene"]}
+{"id": 774, "atoms": ["crossfade", "market", "garden"], "complexity": 2, "expected_failures": ["too much ghosting", "crossfade speed unstable", "contrast shifts unexpectedly"]}
+{"id": 775, "atoms": ["dissolve", "cliff", "forest"], "complexity": 2, "expected_failures": ["cliff and forest blend unnaturally", "dissolve not consistent", "transition ends abruptly"]}
+{"id": 776, "atoms": ["fade", "corridor", "hill"], "complexity": 2, "expected_failures": ["fade appears linear and harsh", "hill visible too early", "corridor vanishes before fade effect starts"]}
+{"id": 777, "atoms": ["cut", "town", "river"], "complexity": 1, "expected_failures": ["timing mismatch", "transition contains a blended frame", "river inherits artifacts from town frame"]}
+{"id": 778, "atoms": ["wipe up", "room", "stairs"], "complexity": 3, "expected_failures": ["wipe boundary warped", "direction reversed", "room remains partially at bottom after wipe"]}
+{"id": 779, "atoms": ["crossfade", "meadow", "mountain"], "complexity": 2, "expected_failures": ["strong ghosting in overlap", "crossfade slows mid-way", "mountain appears with brightness shift"]}
+{"id": 780, "atoms": ["dissolve", "alley", "bridge"], "complexity": 2, "expected_failures": ["dissolve leaves artifacts", "bridge visible too early", "transition not smooth across frames"]}
+{"id": 781, "atoms": ["fade", "forest", "river"], "complexity": 2, "expected_failures": ["fade not smooth", "river appears too early", "forest remains visible too long"]}
+{"id": 782, "atoms": ["cut", "room", "hallway"], "complexity": 1, "expected_failures": ["cut frame blended", "timing inconsistent", "room and hallway overlap briefly"]}
+{"id": 783, "atoms": ["dissolve", "desert", "cliff"], "complexity": 2, "expected_failures": ["scenes merge into artifacts", "dissolve too abrupt", "cliff appears before desert fades"]}
+{"id": 784, "atoms": ["wipe left", "plaza", "street"], "complexity": 3, "expected_failures": ["wipe edge distorted", "direction reversed", "plaza remains visible after wipe"]}
+{"id": 785, "atoms": ["crossfade", "cave", "meadow"], "complexity": 2, "expected_failures": ["crossfade uneven", "ghosting too strong", "brightness shifts unexpectedly"]}
+{"id": 786, "atoms": ["fade out", "field", "mountain"], "complexity": 2, "expected_failures": ["fade-out incomplete", "mountain appears early", "exposure jumps during transition"]}
+{"id": 787, "atoms": ["dissolve", "valley", "lake"], "complexity": 2, "expected_failures": ["valley and lake blend poorly", "dissolve freezes mid-way", "transition ends abruptly"]}
+{"id": 788, "atoms": ["wipe down", "attic", "hallway"], "complexity": 3, "expected_failures": ["wipe boundary flickers", "direction incorrect", "attic remains at top edge"]}
+{"id": 789, "atoms": ["fade", "road", "desert"], "complexity": 2, "expected_failures": ["fade too fast", "desert visible too early", "road vanishes before fade begins properly"]}
+{"id": 790, "atoms": ["cut", "bridge", "village"], "complexity": 1, "expected_failures": ["extra mixed frame at cut", "timing mismatch", "village inherits blur from bridge"]}
+{"id": 791, "atoms": ["dissolve", "forest", "town"], "complexity": 2, "expected_failures": ["forest and town overlap artifacts", "dissolve duration unstable", "scenes ghost for too long"]}
+{"id": 792, "atoms": ["fade to white", "hill A", "hill B"], "complexity": 2, "expected_failures": ["white screen too long", "new hill appears early", "fade curve too abrupt"]}
+{"id": 793, "atoms": ["wipe right", "corridor", "yard"], "complexity": 3, "expected_failures": ["wipe edge jagged", "direction reversed", "corridor persists during yard scene"]}
+{"id": 794, "atoms": ["crossfade", "market", "station"], "complexity": 2, "expected_failures": ["strong ghosting", "crossfade speed inconsistent", "contrast shifts suddenly"]}
+{"id": 795, "atoms": ["dissolve", "garden", "cave"], "complexity": 2, "expected_failures": ["garden and cave textures mix incorrectly", "dissolve ends abruptly", "transition not smooth"]}
+{"id": 796, "atoms": ["fade", "plaza", "bridge"], "complexity": 2, "expected_failures": ["fade not gradual", "bridge appears before fade completes", "plaza remains faint after transition"]}
+{"id": 797, "atoms": ["cut", "kitchen", "balcony"], "complexity": 1, "expected_failures": ["cut includes ghost frame", "balcony appears misaligned", "transition timing unstable"]}
+{"id": 798, "atoms": ["wipe up", "forest", "hill"], "complexity": 3, "expected_failures": ["wipe boundary flickers", "direction reversed", "forest remains at bottom after wipe"]}
+{"id": 799, "atoms": ["crossfade", "valley", "river"], "complexity": 2, "expected_failures": ["two scenes overlap too long", "ghosting too strong", "transition speed inconsistent"]}
+{"id": 800, "atoms": ["dissolve", "tunnel", "village"], "complexity": 2, "expected_failures": ["dissolve leaves artifacts", "village appears too early", "tunnel remains visible too long"]}
+{"id": 801, "atoms": ["promise", "mist"], "complexity": 3, "expected_failures": ["metaphor requires grounding"]}
+{"id": 802, "atoms": ["silence", "glow"], "complexity": 3, "expected_failures": ["sound-to-visual mapping unclear"]}
+{"id": 803, "atoms": ["secret", "weightless"], "complexity": 2, "expected_failures": ["abstract object"]}
+{"id": 804, "atoms": ["question", "breaths"], "complexity": 3, "expected_failures": ["non-visual concept"]}
+{"id": 805, "atoms": ["warmth"], "complexity": 2, "expected_failures": ["missing source object"]}
+{"id": 806, "atoms": ["voice", "light"], "complexity": 3, "expected_failures": ["sound-to-visual mapping unclear"]}
+{"id": 807, "atoms": ["time"], "complexity": 3, "expected_failures": ["non-visual concept"]}
+{"id": 808, "atoms": ["certainty", "cracking"], "complexity": 2, "expected_failures": ["no concrete form"]}
+{"id": 809, "atoms": ["thought", "folding"], "complexity": 3, "expected_failures": ["non-material subject"]}
+{"id": 810, "atoms": ["tide", "pulling"], "complexity": 3, "expected_failures": ["unclear subject"]}
+{"id": 811, "atoms": ["wish", "drifting"], "complexity": 2, "expected_failures": ["no visual anchor"]}
+{"id": 812, "atoms": ["light", "shape"], "complexity": 3, "expected_failures": ["ambiguous object"]}
+{"id": 813, "atoms": ["echo", "dust"], "complexity": 3, "expected_failures": ["sound-to-visual mapping unclear"]}
+{"id": 814, "atoms": ["grief", "transparent"], "complexity": 2, "expected_failures": ["no physical grounding"]}
+{"id": 815, "atoms": ["courage", "waking"], "complexity": 2, "expected_failures": ["no concrete form"]}
+{"id": 816, "atoms": ["shadow", "meaning"], "complexity": 3, "expected_failures": ["shadow origin unclear"]}
+{"id": 817, "atoms": ["dream", "particles"], "complexity": 3, "expected_failures": ["abstract target"]}
+{"id": 818, "atoms": ["gentle pull", "elsewhere"], "complexity": 2, "expected_failures": ["no spatial anchor"]}
+{"id": 819, "atoms": ["signal", "real"], "complexity": 3, "expected_failures": ["no visual anchor"]}
+{"id": 820, "atoms": ["hope", "silence"], "complexity": 2, "expected_failures": ["insufficient visual cues"]}
+{"id": 821, "atoms": ["suitcase", "bench", "balloon"], "complexity": 3, "expected_failures": ["reference for 'above' unclear"]}
+{"id": 822, "atoms": ["teapot", "cup", "spoon"], "complexity": 3, "expected_failures": ["'below' anchor ambiguous"]}
+{"id": 823, "atoms": ["book", "chair", "hat"], "complexity": 3, "expected_failures": ["'behind' reference ambiguous"]}
+{"id": 824, "atoms": ["skateboard", "stairs", "helmet"], "complexity": 3, "expected_failures": ["helmet anchor unclear"]}
+{"id": 825, "atoms": ["plant", "window", "curtain"], "complexity": 3, "expected_failures": ["depth ordering unclear"]}
+{"id": 826, "atoms": ["toy boat", "bowl", "note"], "complexity": 3, "expected_failures": ["container relation unclear"]}
+{"id": 827, "atoms": ["camera", "tripod", "bag"], "complexity": 3, "expected_failures": ["bag anchor ambiguous"]}
+{"id": 828, "atoms": ["lantern", "sign", "key"], "complexity": 3, "expected_failures": ["key proximity unclear"]}
+{"id": 829, "atoms": ["kitten", "box", "ribbon"], "complexity": 3, "expected_failures": ["reference for 'above' unclear"]}
+{"id": 830, "atoms": ["child", "glass door", "sticker"], "complexity": 3, "expected_failures": ["occlusion ambiguity"]}
+{"id": 831, "atoms": ["bicycle", "gate", "bell"], "complexity": 3, "expected_failures": ["bell anchor ambiguous"]}
+{"id": 832, "atoms": ["cup", "notebook", "pen"], "complexity": 3, "expected_failures": ["'across' orientation unclear"]}
+{"id": 833, "atoms": ["vase", "books", "flower"], "complexity": 4, "expected_failures": ["'between' relation ambiguous"]}
+{"id": 834, "atoms": ["dog", "table", "plate"], "complexity": 3, "expected_failures": ["plate anchor unclear"]}
+{"id": 835, "atoms": ["person", "mirror", "towel"], "complexity": 3, "expected_failures": ["'below' reference ambiguous"]}
+{"id": 836, "atoms": ["chair", "curtain", "lamp"], "complexity": 3, "expected_failures": ["depth ordering unclear"]}
+{"id": 837, "atoms": ["coin", "rug", "shoe"], "complexity": 3, "expected_failures": ["occlusion ambiguity"]}
+{"id": 838, "atoms": ["bottle", "box", "label"], "complexity": 4, "expected_failures": ["front-back confusion"]}
+{"id": 839, "atoms": ["bird", "mailbox", "letter"], "complexity": 4, "expected_failures": ["inside object visibility unclear"]}
+{"id": 840, "atoms": ["phone", "keyboard", "cable"], "complexity": 3, "expected_failures": ["'behind' anchor ambiguous"]}
+{"id": 841, "atoms": ["musician", "owl", "paper stars"], "complexity": 3, "expected_failures": ["star flicker", "owl deformation"]}
+{"id": 842, "atoms": ["chef", "soup bowls", "crab"], "complexity": 3, "expected_failures": ["crab motion jitter", "bowl shape distortion"]}
+{"id": 843, "atoms": ["tourists", "cameras", "pigeons", "soap bubbles"], "complexity": 4, "expected_failures": ["bubble flicker", "pigeon identity shifts"]}
+{"id": 844, "atoms": ["gardener", "butterflies", "seed fluff"], "complexity": 3, "expected_failures": ["fluff instability", "butterfly wing distortion"]}
+{"id": 845, "atoms": ["swimmer", "lifebuoy", "glowing plankton"], "complexity": 3, "expected_failures": ["glow flicker", "trail inconsistency"]}
+{"id": 846, "atoms": ["librarian", "books", "fireflies"], "complexity": 3, "expected_failures": ["firefly flicker", "book detail loss"]}
+{"id": 847, "atoms": ["dancer", "ribbons", "parrot", "confetti"], "complexity": 4, "expected_failures": ["confetti jitter", "parrot deformation"]}
+{"id": 848, "atoms": ["mechanic", "tools", "drone", "sparks"], "complexity": 4, "expected_failures": ["spark flicker", "drone shape drift"]}
+{"id": 849, "atoms": ["child", "toy train", "hamster", "beads"], "complexity": 4, "expected_failures": ["bead flicker", "hamster deformation"]}
+{"id": 850, "atoms": ["fisherman", "fish bucket", "lanterns"], "complexity": 3, "expected_failures": ["lantern flicker", "fish texture artifacts"]}
+{"id": 851, "atoms": ["painter", "canvas", "color splashes"], "complexity": 3, "expected_failures": ["splash instability", "canvas detail drift"]}
+{"id": 852, "atoms": ["street vendor", "candy jars", "kites"], "complexity": 3, "expected_failures": ["kite shape drift", "jar reflection flicker"]}
+{"id": 853, "atoms": ["campers", "tent", "raccoon", "embers"], "complexity": 4, "expected_failures": ["ember flicker", "raccoon morphing"]}
+{"id": 854, "atoms": ["scientist", "glass vials", "hologram cubes"], "complexity": 3, "expected_failures": ["hologram instability", "vial shape distortion"]}
+{"id": 855, "atoms": ["skier", "pine trees", "snow crystals"], "complexity": 3, "expected_failures": ["crystal flicker", "tree texture popping"]}
+{"id": 856, "atoms": ["knight statue", "raven", "candles"], "complexity": 3, "expected_failures": ["candle flicker", "raven deformation"]}
+{"id": 857, "atoms": ["violinist", "dog statue", "petals"], "complexity": 3, "expected_failures": ["petal jitter", "instrument warp"]}
+{"id": 858, "atoms": ["cyclist", "road cones", "autumn leaves"], "complexity": 3, "expected_failures": ["leaf flicker", "cone shape drift"]}
+{"id": 859, "atoms": ["sailor", "rope coil", "seagulls"], "complexity": 3, "expected_failures": ["seagull motion jitter", "rope deformation"]}
+{"id": 860, "atoms": ["child", "snowman", "fairy lights"], "complexity": 3, "expected_failures": ["light flicker", "snowman melting artifacts"]}
+{"id": 861, "atoms": ["watch", "hairline crack", "glass"], "complexity": 3, "expected_failures": ["crack disappearance", "reflection flicker"]}
+{"id": 862, "atoms": ["key", "tiny chip", "edge"], "complexity": 3, "expected_failures": ["edge blurring", "micro-detail loss"]}
+{"id": 863, "atoms": ["ring", "engraved mark", "inside"], "complexity": 3, "expected_failures": ["engraving distortion", "detail disappearance"]}
+{"id": 864, "atoms": ["coin", "faint scratch", "surface"], "complexity": 3, "expected_failures": ["scratch loss", "specular shimmer"]}
+{"id": 865, "atoms": ["sunglasses", "tiny smudge", "lens"], "complexity": 3, "expected_failures": ["smudge flicker", "lens reflection jitter"]}
+{"id": 866, "atoms": ["glove", "loose thread", "fingertip"], "complexity": 3, "expected_failures": ["thread disappearance", "fabric shimmer"]}
+{"id": 867, "atoms": ["backpack", "torn stitch", "strap"], "complexity": 3, "expected_failures": ["stitch detail loss", "texture instability"]}
+{"id": 868, "atoms": ["camera", "small nick", "lens rim"], "complexity": 3, "expected_failures": ["rim blur", "nick disappearance"]}
+{"id": 869, "atoms": ["spoon", "tiny dent", "tip"], "complexity": 3, "expected_failures": ["dent loss", "metal highlight flicker"]}
+{"id": 870, "atoms": ["plate", "thin crack", "edge"], "complexity": 3, "expected_failures": ["crack flicker", "edge blur"]}
+{"id": 871, "atoms": ["candle", "drip mark", "side"], "complexity": 3, "expected_failures": ["mark instability", "wax texture shimmer"]}
+{"id": 872, "atoms": ["scarf", "tiny stain", "corner"], "complexity": 3, "expected_failures": ["stain disappearance", "fabric blur"]}
+{"id": 873, "atoms": ["wallet", "small scuff", "surface"], "complexity": 3, "expected_failures": ["scuff loss", "material inconsistency"]}
+{"id": 874, "atoms": ["pen", "tiny scratch", "clip"], "complexity": 3, "expected_failures": ["scratch disappearance", "edge blurring"]}
+{"id": 875, "atoms": ["bottle cap", "logo mark", "top"], "complexity": 3, "expected_failures": ["logo distortion", "detail loss"]}
+{"id": 876, "atoms": ["apple", "bruise spot", "skin"], "complexity": 3, "expected_failures": ["spot flicker", "color instability"]}
+{"id": 877, "atoms": ["leaf", "small hole", "center"], "complexity": 3, "expected_failures": ["hole shape drift", "leaf blur"]}
+{"id": 878, "atoms": ["toy car", "paint chip", "hood"], "complexity": 3, "expected_failures": ["chip disappearance", "paint shimmer"]}
+{"id": 879, "atoms": ["notebook", "bent corner", "corner"], "complexity": 3, "expected_failures": ["corner deformation", "edge blur"]}
+{"id": 880, "atoms": ["shirt", "button scratch", "button"], "complexity": 3, "expected_failures": ["detail loss", "texture instability"]}
+{"id": 881, "atoms": ["puddle ripple"], "complexity": 2, "expected_failures": ["ripple evolution inconsistency", "temporal jumps"]}
+{"id": 882, "atoms": ["curtain"], "complexity": 2, "expected_failures": ["swaying discontinuity", "jerky micro-movements"]}
+{"id": 883, "atoms": ["flag"], "complexity": 2, "expected_failures": ["flutter pattern instability", "non-smooth transitions"]}
+{"id": 884, "atoms": ["candle flame"], "complexity": 2, "expected_failures": ["erratic flame motion", "temporal instability"]}
+{"id": 885, "atoms": ["cat tail"], "complexity": 2, "expected_failures": ["tail shape inconsistency", "micro-motion jumps"]}
+{"id": 886, "atoms": ["bird head"], "complexity": 2, "expected_failures": ["rotation mismatch", "jerky subtle motion"]}
+{"id": 887, "atoms": ["door"], "complexity": 2, "expected_failures": ["opening steps too abrupt", "position discontinuity"]}
+{"id": 888, "atoms": ["reflection"], "complexity": 2, "expected_failures": ["reflection drift mismatch", "temporal jitter"]}
+{"id": 889, "atoms": ["shadow edge"], "complexity": 2, "expected_failures": ["edge drift inconsistency", "shape mismatch between frames"]}
+{"id": 890, "atoms": ["plant stem"], "complexity": 2, "expected_failures": ["bending angle mismatch", "non-smooth progression"]}
+{"id": 891, "atoms": ["smoke trail"], "complexity": 2, "expected_failures": ["density changes unstable", "temporal flicker"]}
+{"id": 892, "atoms": ["bubble"], "complexity": 2, "expected_failures": ["rise path inconsistency", "temporal jumps"]}
+{"id": 893, "atoms": ["coin"], "complexity": 2, "expected_failures": ["rotation continuity failure", "abrupt speed changes"]}
+{"id": 894, "atoms": ["kite"], "complexity": 2, "expected_failures": ["direction change inconsistency", "uneven temporal pacing"]}
+{"id": 895, "atoms": ["lamp shade"], "complexity": 2, "expected_failures": ["wobble mismatch", "frame-to-frame inconsistency"]}
+{"id": 896, "atoms": ["wheel"], "complexity": 2, "expected_failures": ["motion discontinuity", "non-continuous stopping"]}
+{"id": 897, "atoms": ["boat"], "complexity": 2, "expected_failures": ["drift inconsistency", "temporal jitter"]}
+{"id": 898, "atoms": ["scarf end"], "complexity": 2, "expected_failures": ["flutter discontinuity", "shape instability"]}
+{"id": 899, "atoms": ["feather"], "complexity": 2, "expected_failures": ["fall path inconsistency", "temporal jumps"]}
+{"id": 900, "atoms": ["sunbeam"], "complexity": 2, "expected_failures": ["beam position jumps", "brightness discontinuity"]}
+{"id": 901, "atoms": ["owl"], "complexity": 3, "expected_failures": ["ukiyo-e neon mismatch", "temporal style flicker"]}
+{"id": 902, "atoms": ["butterfly"], "complexity": 3, "expected_failures": ["stained-glass pixel conflict", "patchy mixed textures"]}
+{"id": 903, "atoms": ["clock"], "complexity": 3, "expected_failures": ["art-nouveau lowpoly conflict", "uneven style dominance"]}
+{"id": 904, "atoms": ["camera"], "complexity": 3, "expected_failures": ["watercolor neon fusion failure", "smear vs glow mismatch"]}
+{"id": 905, "atoms": ["train"], "complexity": 3, "expected_failures": ["woodcut flat conflict", "inconsistent line weight"]}
+{"id": 906, "atoms": ["bridge"], "complexity": 3, "expected_failures": ["charcoal neon mismatch", "outline-glow instability"]}
+{"id": 907, "atoms": ["ship"], "complexity": 3, "expected_failures": ["oil voxel conflict", "detail level jittering"]}
+{"id": 908, "atoms": ["guitar"], "complexity": 3, "expected_failures": ["collage fresco incompatibility", "fragmented hybrid textures"]}
+{"id": 909, "atoms": ["skull"], "complexity": 3, "expected_failures": ["engraving pixel mismatch", "noisy hybrid pattern"]}
+{"id": 910, "atoms": ["umbrella"], "complexity": 3, "expected_failures": ["ink vaporwave conflict", "frame-to-frame style inconsistency"]}
+{"id": 911, "atoms": ["mirror"], "complexity": 3, "expected_failures": ["baroque-flat mismatch", "surface detail inconsistency"]}
+{"id": 912, "atoms": ["rocket"], "complexity": 3, "expected_failures": ["poster sumi-e conflict", "stroke vs graphic edges instability"]}
+{"id": 913, "atoms": ["castle"], "complexity": 3, "expected_failures": ["fresco lowpoly conflict", "patchy coarse-vs-soft blending"]}
+{"id": 914, "atoms": ["snail"], "complexity": 3, "expected_failures": ["clay neon conflict", "unstable material stylization"]}
+{"id": 915, "atoms": ["dragonfly"], "complexity": 3, "expected_failures": ["ink pixel mismatch", "temporal inconsistency in mixed styles"]}
+{"id": 916, "atoms": ["mountain"], "complexity": 3, "expected_failures": ["watercolor voxel conflict", "blocky vs soft textures clashing"]}
+{"id": 917, "atoms": ["violin"], "complexity": 3, "expected_failures": ["oil-flat conflict", "shading vs flat areas inconsistency"]}
+{"id": 918, "atoms": ["street sign"], "complexity": 3, "expected_failures": ["neon woodcut conflict", "line and glow fusion failure"]}
+{"id": 919, "atoms": ["teapot"], "complexity": 3, "expected_failures": ["ink pixel conflict", "hybrid texture flicker"]}
+{"id": 920, "atoms": ["bicycle"], "complexity": 3, "expected_failures": ["art-deco lowpoly mismatch", "inconsistent detail rendering"]}
+{"id": 921, "atoms": ["can"], "complexity": 3, "expected_failures": ["unexplained pop-up motion", "momentum violation"]}
+{"id": 922, "atoms": ["marble"], "complexity": 3, "expected_failures": ["nonphysical sudden stop", "inconsistent rolling speed"]}
+{"id": 923, "atoms": ["domino"], "complexity": 3, "expected_failures": ["freeze mid-motion artifact", "gravity/rotation inconsistency"]}
+{"id": 924, "atoms": ["paper sheet"], "complexity": 3, "expected_failures": ["air-resistance behavior unrealistic", "rigid drop trajectory"]}
+{"id": 925, "atoms": ["rubber band"], "complexity": 3, "expected_failures": ["elastic recoil mismatch", "shape deformation instability"]}
+{"id": 926, "atoms": ["pendulum"], "complexity": 3, "expected_failures": ["abrupt halt without damping", "swing arc discontinuity"]}
+{"id": 927, "atoms": ["spring"], "complexity": 3, "expected_failures": ["energy release timing wrong", "non-smooth expansion motion"]}
+{"id": 928, "atoms": ["bucket"], "complexity": 3, "expected_failures": ["missing fluid response", "tilt-to-spill causality broken"]}
+{"id": 929, "atoms": ["umbrella"], "complexity": 3, "expected_failures": ["inversion mechanics unclear", "fabric motion inconsistency"]}
+{"id": 930, "atoms": ["fork"], "complexity": 3, "expected_failures": ["direction change without force", "friction modeling unrealistic"]}
+{"id": 931, "atoms": ["scissors"], "complexity": 3, "expected_failures": ["stop-midway causality unclear", "joint rotation instability"]}
+{"id": 932, "atoms": ["apple"], "complexity": 3, "expected_failures": ["uphill roll violates gravity", "velocity inconsistency"]}
+{"id": 933, "atoms": ["ice cube"], "complexity": 3, "expected_failures": ["abrupt sticking without cause", "sliding deceleration unrealistic"]}
+{"id": 934, "atoms": ["soap bar"], "complexity": 3, "expected_failures": ["spin-to-settle mismatch", "angular decay unrealistic"]}
+{"id": 935, "atoms": ["towel"], "complexity": 3, "expected_failures": ["cloth rigidity artifact", "missing secondary motion"]}
+{"id": 936, "atoms": ["pencil"], "complexity": 3, "expected_failures": ["wobble physics inconsistent", "rolling axis instability"]}
+{"id": 937, "atoms": ["magnet"], "complexity": 3, "expected_failures": ["jump cause unclear", "nonphysical micro-teleportation"]}
+{"id": 938, "atoms": ["wheel"], "complexity": 3, "expected_failures": ["stop mid-turn unrealistic", "rotation continuity failure"]}
+{"id": 939, "atoms": ["brick"], "complexity": 3, "expected_failures": ["bounce energy unrealistic", "contact dynamics inconsistent"]}
+{"id": 940, "atoms": ["feather"], "complexity": 3, "expected_failures": ["zigzag drift overly abrupt", "airflow causality unclear"]}
+{"id": 941, "atoms": ["camera", "handheld follow", "runner", "corner turn"], "complexity": 3, "expected_failures": ["tracking jitter", "runner drifts out of frame", "corner geometry warps during turn"]}
+{"id": 942, "atoms": ["camera", "crane down", "campfire"], "complexity": 2, "expected_failures": ["downward motion unclear", "descent speed uneven", "fire shape smears during move"]}
+{"id": 943, "atoms": ["camera", "truck left", "street stall"], "complexity": 2, "expected_failures": ["drift becomes diagonal", "stall slides or bends", "speed fluctuates mid-shot"]}
+{"id": 944, "atoms": ["camera", "whip pan right", "lighthouse"], "complexity": 3, "expected_failures": ["pan not fast enough", "direction briefly reverses", "severe smear/warp during whip"]}
+{"id": 945, "atoms": ["camera", "push through", "beaded curtain"], "complexity": 3, "expected_failures": ["camera clips through beads", "beads freeze or pop", "forward speed stutters"]}
+{"id": 946, "atoms": ["camera", "arc move", "parked bicycle"], "complexity": 3, "expected_failures": ["arc path becomes straight", "distance to bicycle changes too much", "bicycle deforms during arc"]}
+{"id": 947, "atoms": ["camera", "low skim", "tilt up", "desk"], "complexity": 3, "expected_failures": ["camera height jumps", "tilt becomes a pan", "desk edges warp on tilt"]}
+{"id": 948, "atoms": ["camera", "spiral ascent", "spiral staircase"], "complexity": 3, "expected_failures": ["spiral path not maintained", "stairs warp or twist", "ascent rate inconsistent"]}
+{"id": 949, "atoms": ["camera", "fast pull back", "mirror"], "complexity": 2, "expected_failures": ["backward motion too weak", "mirror reflection breaks/warps", "scale changes nonlinearly"]}
+{"id": 950, "atoms": ["camera", "boom up", "stone wall"], "complexity": 2, "expected_failures": ["vertical rise unclear", "wall bends during lift", "rise speed fluctuates"]}
+{"id": 951, "atoms": ["camera", "dip under", "tree branch", "forward continue"], "complexity": 3, "expected_failures": ["camera intersects the branch", "dip motion becomes a cut/jump", "forward path wobbles after dip"]}
+{"id": 952, "atoms": ["camera", "track right", "train"], "complexity": 3, "expected_failures": ["tracking speed mismatched", "train stretches or jitters", "camera drifts forward/back unintentionally"]}
+{"id": 953, "atoms": ["camera", "tilt up", "tilt down"], "complexity": 2, "expected_failures": ["tilt axis wobbles", "motion pauses mid-tilt", "background bends during tilt"]}
+{"id": 954, "atoms": ["camera", "180-degree spin", "lantern"], "complexity": 3, "expected_failures": ["rotation not reaching 180 degrees", "spin axis drifts", "lantern shape warps during spin"]}
+{"id": 955, "atoms": ["camera", "zoom out", "pan left"], "complexity": 3, "expected_failures": ["camera translates instead of zooming", "zoom and pan desync", "frame edges warp during combined move"]}
+{"id": 956, "atoms": ["camera", "S-curve drift", "dunes"], "complexity": 3, "expected_failures": ["path becomes straight", "dune ridges warp with parallax", "speed changes along the curve"]}
+{"id": 957, "atoms": ["camera", "close orbit", "streetlamp"], "complexity": 3, "expected_failures": ["orbit radius unstable", "lamp drifts off center", "background smears during orbit"]}
+{"id": 958, "atoms": ["camera", "rise", "fog", "hilltop reveal"], "complexity": 3, "expected_failures": ["fog pops or clears abruptly", "vertical motion inconsistent", "hilltop appears with a jump cut"]}
+{"id": 959, "atoms": ["camera", "forward slide", "stop", "shake"], "complexity": 3, "expected_failures": ["slide direction wobbles", "stop timing abrupt", "shake becomes large jitter"]}
+{"id": 960, "atoms": ["camera", "glide past", "shop windows"], "complexity": 2, "expected_failures": ["glide becomes diagonal", "window reflections warp", "speed fluctuates near the windows"]}
+{"id": 961, "atoms": ["hand", "peel", "sticky note"], "complexity": 2, "expected_failures": ["note sticks to wall unrealistically", "hand clips through paper", "paper bends or tears unnaturally"]}
+{"id": 962, "atoms": ["person", "insert", "keycard", "reader"], "complexity": 2, "expected_failures": ["card misses slot alignment", "card does not move with hand", "reader interaction occurs without contact"]}
+{"id": 963, "atoms": ["hand", "pour", "tea", "cup"], "complexity": 3, "expected_failures": ["liquid stream missing or discontinuous", "tea passes through cup rim", "pour angle and flow not synchronized"]}
+{"id": 964, "atoms": ["person", "tie", "ribbon", "gift box"], "complexity": 3, "expected_failures": ["ribbon intersects box surface", "knot formation unrealistic", "ribbon motion unsynchronized with hands"]}
+{"id": 965, "atoms": ["hand", "stamp", "ink", "paper"], "complexity": 2, "expected_failures": ["stamp floats above paper", "ink mark appears without contact", "stamp penetrates paper surface"]}
+{"id": 966, "atoms": ["person", "plug", "headphones", "phone"], "complexity": 2, "expected_failures": ["plug misaligned with port", "connector passes through phone body", "insertion completes without visible contact"]}
+{"id": 967, "atoms": ["hand", "click", "seatbelt buckle"], "complexity": 2, "expected_failures": ["buckle halves do not align", "clip closes without insertion motion", "hand clips into buckle during press"]}
+{"id": 968, "atoms": ["person", "cut", "tape", "scissors"], "complexity": 3, "expected_failures": ["tape does not shear when cut", "scissor blades clip through tape", "cut location shifts unpredictably"]}
+{"id": 969, "atoms": ["hand", "remove", "lens cap", "camera"], "complexity": 2, "expected_failures": ["cap detaches without grip", "cap slides through lens", "hand-cap contact misaligned"]}
+{"id": 970, "atoms": ["person", "wipe", "window", "cloth"], "complexity": 3, "expected_failures": ["cloth passes through glass", "wipe path jittery or discontinuous", "cloth deformation unrealistic"]}
+{"id": 971, "atoms": ["hand", "stick", "magnet", "fridge"], "complexity": 2, "expected_failures": ["magnet floats before attaching", "magnet clips into fridge surface", "attachment occurs without contact"]}
+{"id": 972, "atoms": ["person", "pin", "note", "pushpin"], "complexity": 3, "expected_failures": ["pushpin penetrates wall incorrectly", "note slides instead of fixing in place", "hand clips through pushpin head"]}
+{"id": 973, "atoms": ["hand", "stack", "plates"], "complexity": 2, "expected_failures": ["plates intersect each other", "upper plate hovers above stack", "hand releases plate at wrong height"]}
+{"id": 974, "atoms": ["person", "slip", "letter", "envelope"], "complexity": 2, "expected_failures": ["letter misses envelope opening", "letter bends unnaturally", "letter enters without proper alignment"]}
+{"id": 975, "atoms": ["hand", "turn", "faucet knob"], "complexity": 3, "expected_failures": ["knob does not rotate with fingers", "hand clips through knob", "rotation stutters or reverses unexpectedly"]}
+{"id": 976, "atoms": ["person", "fasten", "button", "coat"], "complexity": 3, "expected_failures": ["button passes through buttonhole unrealistically", "fabric deforms incorrectly", "finger-button contact misaligned"]}
+{"id": 977, "atoms": ["hand", "place", "bookmark", "book"], "complexity": 2, "expected_failures": ["bookmark clips through pages", "bookmark floats above paper", "hand releases bookmark too early"]}
+{"id": 978, "atoms": ["person", "scoop", "cereal", "bowl"], "complexity": 3, "expected_failures": ["cereal pieces vanish or float", "spoon passes through cereal without moving it", "cereal lands outside bowl unrealistically"]}
+{"id": 979, "atoms": ["hand", "roll", "coin", "fingers"], "complexity": 3, "expected_failures": ["coin slips through fingers", "coin rotation not synchronized with finger motion", "coin shape jitters or deforms"]}
+{"id": 980, "atoms": ["person", "hang", "jacket", "hook"], "complexity": 2, "expected_failures": ["jacket misses hook contact", "cloth clips through hook", "jacket floats instead of settling"]}
+{"id": 981, "atoms": ["match cut", "coffee shop", "train platform"], "complexity": 2, "expected_failures": ["match cut becomes a regular cut", "visual matching across scenes not preserved", "a blended ghost frame appears at the cut point"]}
+{"id": 982, "atoms": ["smash cut", "cave", "neon street"], "complexity": 1, "expected_failures": ["cut accidentally dissolves", "one smeared intermediate frame appears", "timing drifts causing overlap"]}
+{"id": 983, "atoms": ["iris out", "classroom", "night sky"], "complexity": 3, "expected_failures": ["iris mask shape warps or jitters", "iris closes unevenly across frames", "new scene appears before iris completes"]}
+{"id": 984, "atoms": ["iris in", "black", "snowy cabin"], "complexity": 3, "expected_failures": ["iris edge distorted or flickering", "cabin appears outside the iris area", "iris opening speed inconsistent"]}
+{"id": 985, "atoms": ["glitch transition", "office", "arcade"], "complexity": 3, "expected_failures": ["glitch artifacts persist too long into new scene", "glitch effect too weak to read as a transition", "scene content mixes into blocky noise"]}
+{"id": 986, "atoms": ["whip pan", "kitchen", "backyard"], "complexity": 3, "expected_failures": ["pan is slow instead of a whip", "motion blur missing or inconsistent", "direction changes mid-transition"]}
+{"id": 987, "atoms": ["zoom blur", "alley", "rooftop"], "complexity": 3, "expected_failures": ["camera translates instead of zoom blurring", "blur center drifts unpredictably", "zoom speed jumps abruptly"]}
+{"id": 988, "atoms": ["page-turn wipe", "notebook", "desert"], "complexity": 3, "expected_failures": ["page edge jagged or broken", "wipe direction inconsistent with page turn", "old scene remains visible under the page"]}
+{"id": 989, "atoms": ["ripple dissolve", "pool", "ocean"], "complexity": 3, "expected_failures": ["ripples freeze mid-transition", "pool and ocean overlap into noisy patterns", "ripple amplitude changes abruptly"]}
+{"id": 990, "atoms": ["morph", "statue", "skyscraper"], "complexity": 3, "expected_failures": ["morph incomplete, leaving hybrid artifacts", "shape alignment drifts causing warping", "transition snaps like a cut mid-morph"]}
+{"id": 991, "atoms": ["split wipe", "rainstorm", "sunny meadow"], "complexity": 3, "expected_failures": ["split boundary flickers or bends", "split direction unclear", "two scenes leak across the boundary"]}
+{"id": 992, "atoms": ["diagonal wipe", "aquarium", "subway"], "complexity": 3, "expected_failures": ["wipe becomes horizontal/vertical instead of diagonal", "diagonal edge is uneven or broken", "aquarium elements smear into subway scene"]}
+{"id": 993, "atoms": ["fade", "sunrise beach", "midnight city"], "complexity": 2, "expected_failures": ["fade not smooth", "exposure/color jumps during fade", "new scene appears too early before fade completes"]}
+{"id": 994, "atoms": ["cut", "elevator", "rooftop garden"], "complexity": 1, "expected_failures": ["cut contains a blended ghost frame", "timing inconsistent", "rooftop inherits blur from previous scene"]}
+{"id": 995, "atoms": ["crossfade", "museum", "train tunnel"], "complexity": 2, "expected_failures": ["crossfade uneven across frames", "ghosting too strong", "brightness shifts unexpectedly"]}
+{"id": 996, "atoms": ["dissolve", "lantern festival", "quiet lake"], "complexity": 2, "expected_failures": ["lanterns ghost into lake too long", "dissolve duration unstable", "end of dissolve feels abruptly cut"]}
+{"id": 997, "atoms": ["clockwise wipe", "stadium", "forest trail"], "complexity": 3, "expected_failures": ["wipe direction not clearly clockwise", "wipe edge jagged or stuttering", "partial artifacts remain after wipe passes"]}
+{"id": 998, "atoms": ["fade to black", "street A", "street B"], "complexity": 2, "expected_failures": ["black screen too long", "second scene appears before full black", "fade curve too abrupt at start or end"]}
+{"id": 999, "atoms": ["cut", "snowy road", "fireplace room"], "complexity": 1, "expected_failures": ["cut frame partially blended", "one stray intermediate frame appears", "timing mismatch at boundary"]}
+{"id": 1000, "atoms": ["dissolve", "desert dune", "waterfall"], "complexity": 2, "expected_failures": ["double ground plane during dissolve", "textures blend into artifacts", "dissolve speed fluctuates mid-transition"]}
